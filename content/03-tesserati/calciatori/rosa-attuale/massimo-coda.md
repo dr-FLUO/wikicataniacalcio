@@ -1,14 +1,14 @@
 ---
 title: Massimo Coda — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Massimo Coda, attaccante del Calcio Catania con 14 presenze e 4
+description: Biografia, presenze e statistiche ufficiali di Massimo Coda, attaccante del Calcio Catania con 15 presenze e 5
   gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/rosa-attuale/massimo-coda
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-11-25'
+last_verified_date: '2026-12-02'
 role: Attaccante
 current_squad: true
-total_appearances: 14
+total_appearances: 15
 seasons_count: 1
 tags:
 - calciatori
@@ -56,11 +56,11 @@ height: 184 cm
 foot: Destro
 catania_periods:
 - 2024-
-total_goals: 4
+total_goals: 5
 total_assists: 1
-minutes_played: 627
+minutes_played: 648
 locked: true
-locked_date: '2026-11-25'
+locked_date: '2026-12-02'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 33763
 ---
@@ -94,9 +94,9 @@ tm_id: 33763
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>14</td>
+        <td>15</td>
         <th>Goal / Assist</th>
-        <td>4 / 1</td>
+        <td>5 / 1</td>
       </tr>
     </tbody>
   </table>
@@ -110,11 +110,11 @@ tm_id: 33763
 
 | Stagione | Ruolo Tattico | Presenze | Gol | Assist | Ammonizioni | Espulsioni | Minuti Giocati |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-2027** | Punta centrale | 14 | 4 | 1 | 1 | 0 | 627' |
-| **TOTALE** | — | **14** | **4** | **1** | **1** | **0** | **627'** |
+| **2026-2027** | Punta centrale | 15 | 5 | 1 | 1 | 0 | 648' |
+| **TOTALE** | — | **15** | **5** | **1** | **1** | **0** | **648'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **14 presenze ufficiali**, disputando **627 minuti** di gioco effettivo, siglando **4 gol** e servendo **1 assist** distribuiti su **1 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **15 presenze ufficiali**, disputando **648 minuti** di gioco effettivo, siglando **5 gol** e servendo **1 assist** distribuiti su **1 stagioni sportive**.
 
 
 ---

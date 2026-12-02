@@ -1,13 +1,13 @@
 ---
 title: Alessandro Raimo — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Alessandro Raimo, difensore del Calcio Catania con 54 presenze
+description: Biografia, presenze e statistiche ufficiali di Alessandro Raimo, difensore del Calcio Catania con 55 presenze
   e 1 gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/rosa-attuale/alessandro-raimo
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-11-25'
+last_verified_date: '2026-12-02'
 role: Difensore
-total_appearances: 54
+total_appearances: 55
 seasons_count: 3
 tags:
 - calciatori
@@ -58,9 +58,9 @@ catania_periods:
 - 2024-
 total_goals: 1
 total_assists: 3
-minutes_played: 2692
+minutes_played: 2737
 locked: true
-locked_date: '2026-11-25'
+locked_date: '2026-12-02'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 392060
 ---
@@ -94,7 +94,7 @@ tm_id: 392060
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>54</td>
+        <td>55</td>
         <th>Goal / Assist</th>
         <td>1 / 3</td>
       </tr>
@@ -112,18 +112,18 @@ Laterale destro di spinta e applicazione difensiva, **Alessandro Raimo** (Ponted
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **2024-2025** | Terzino destro | 33 | 1 | 3 | 3 | 0 | 2050' |
 | **2025-2026** | Terzino destro | 16 | 0 | 0 | 0 | 0 | 368' |
-| **2026-2027** | Terzino destro | 5 | 0 | 0 | 2 | 0 | 274' |
-| **TOTALE** | — | **54** | **1** | **3** | **5** | **0** | **2692'** |
+| **2026-2027** | Terzino destro | 6 | 0 | 0 | 2 | 0 | 319' |
+| **TOTALE** | — | **55** | **1** | **3** | **5** | **0** | **2737'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **54 presenze ufficiali**, disputando **2692 minuti** di gioco effettivo, siglando **1 gol** e servendo **3 assist** distribuiti su **3 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **55 presenze ufficiali**, disputando **2737 minuti** di gioco effettivo, siglando **1 gol** e servendo **3 assist** distribuiti su **3 stagioni sportive**.
 
 
 ## Profilo e Carriera in Rossazzurro
 
 Prelevato a parametro zero dalla Carrarese nell'estate della [[02-cronistoria/stagioni/2024-2025|stagione 2024-2025]], il terzino toscano si conquistò subito un posto sulla corsia destra dello scacchiere affidato a [[03-tesserati/allenatori/domenico-toscano|Domenico Toscano]]. In quella prima annata visse il proprio picco statistico in maglia rossazzurra, collezionando **33 presenze ufficiali, 2.050 minuti e 3 assist**, oltre alla rete pesantissima siglata alla 38ª giornata nel 2-1 esterno sul campo del Potenza che suggellò l'accesso ai playoff.
 
-Nella [[02-cronistoria/stagioni/2025-2026|stagione 2025-2026]], segnata dall'avvicendamento tra Toscano e [[03-tesserati/allenatori/william-viali|William Viali]] e conclusa con il secondo posto nel girone C fino alla semifinale degli spareggi promozione, Raimo garantì affidabilità nelle rotazioni con **16 apparizioni e 368 minuti**. Confermato in organico anche nella [[02-cronistoria/stagioni/2026-2027|2026-2027]] alle dipendenze di [[03-tesserati/allenatori/emilio-longo|Emilio Longo]], ha aggiunto altre **5 partite** (274 minuti), portando il suo bilancio complessivo sotto il Vulcano a **54 presenze, 1 gol, 3 assist e 2.692 minuti** di gioco.
+Nella [[02-cronistoria/stagioni/2025-2026|stagione 2025-2026]], segnata dall'avvicendamento tra Toscano e [[03-tesserati/allenatori/william-viali|William Viali]] e conclusa con il secondo posto nel girone C fino alla semifinale degli spareggi promozione, Raimo garantì affidabilità nelle rotazioni con **16 apparizioni e 368 minuti**. Confermato in organico anche nella [[02-cronistoria/stagioni/2026-2027|2026-2027]] alle dipendenze di [[03-tesserati/allenatori/emilio-longo|Emilio Longo]], ha aggiunto altre **6 partite** (319 minuti), portando il suo bilancio complessivo sotto il Vulcano a **55 presenze, 1 gol, 3 assist e 2.737 minuti** di gioco.
 
 ---
 

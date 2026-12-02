@@ -5,7 +5,7 @@ description: Biografia, presenze e statistiche ufficiali di Emanuele Torrasi, ce
 slug: 03-tesserati/calciatori/rosa-attuale/emanuele-torrasi
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-11-25'
+last_verified_date: '2026-12-02'
 role: Centrocampista
 current_squad: true
 total_appearances: 5
@@ -60,7 +60,7 @@ total_goals: 0
 total_assists: 0
 minutes_played: 271
 locked: true
-locked_date: '2026-11-25'
+locked_date: '2026-12-02'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 315870
 ---

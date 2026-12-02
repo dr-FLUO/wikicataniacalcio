@@ -1,10 +1,10 @@
 ---
 title: "Tabellini Storici, Classifica Perpetua degli Avversari e Archivio dei Precedenti"
-description: "Archivio dei tabellini storici certificati, classifica perpetua delle squadre più affrontate (3.344 gare ufficiali contro 274 avversarie dal 1929 a oggi) e bilancio dei precedenti del Calcio Catania."
+description: "Archivio dei tabellini storici certificati, classifica perpetua delle squadre più affrontate (3.345 gare ufficiali contro 274 avversarie dal 1929 a oggi) e bilancio dei precedenti del Calcio Catania."
 slug: 02-cronistoria/partite-storiche
 entity_type: section_index
 status: verified
-last_verified_date: 2026-11-25
+last_verified_date: 2026-12-02
 tags:
 - partite
 - tabellini
@@ -22,7 +22,7 @@ sources:
   title: Spoglio integrale dei 95 fascicoli stagionali ufficiali (1929-2027)
   publisher: Wiki Calcio Catania
   year: 2026
-  reference: Censimento di 3.344 incontri ufficiali tra campionati, spareggi/play-off e coppe
+  reference: Censimento di 3.345 incontri ufficiali tra campionati, spareggi/play-off e coppe
 - author: Archivio Storico Ufficiale della Lega Serie A, Lega B, Lega Pro e FIGC
   title: Referti e Comunicati Ufficiali (1929-2026)
   publisher: FIGC, Roma
@@ -65,7 +65,7 @@ Questa sezione raccoglie i **tabellini certificati** delle partite spartiacque d
 ## 2. Archivio Storico dei Precedenti e Classifica delle Squadre più Affrontate (1929–Oggi)
 
 > [!abstract] Censimento Perpetuo su 95 Stagioni Ufficiali (1929–2027)
-> Dall'analisi integrale di tutte le **[[02-cronistoria/stagioni/index|95 stagioni agonistiche]]** in archivio — dalla Seconda Divisione [[02-cronistoria/stagioni/1929-1930|1929-1930]] fino alla 15ª giornata della stagione in corso [[02-cronistoria/stagioni/2026-2027|2026-2027]] — risultano censite **3.344 partite ufficiali** (tra campionati nazionali e regionali, spareggi/play-off, Coppa Italia e Coppa Italia Serie C/D) disputate contro **274 società avversarie** distinte, unificando per ciascun club le diverse denominazioni storiche assunte nel corso dei decenni.
+> Dall'analisi integrale di tutte le **[[02-cronistoria/stagioni/index|95 stagioni agonistiche]]** in archivio — dalla Seconda Divisione [[02-cronistoria/stagioni/1929-1930|1929-1930]] fino alla 16ª giornata della stagione in corso [[02-cronistoria/stagioni/2026-2027|2026-2027]] — risultano censite **3.345 partite ufficiali** (tra campionati nazionali e regionali, spareggi/play-off, Coppa Italia e Coppa Italia Serie C/D) disputate contro **274 società avversarie** distinte, unificando per ciascun club le diverse denominazioni storiche assunte nel corso dei decenni.
 
 ### 2.1 Curiosità e Primati Statistici sui Confronti Diretti
 
@@ -149,7 +149,7 @@ Per l'analisi dettagliata dei singoli incroci storici, consulta le schede monogr
 | **[[02-cronistoria/partite-storiche/precedenti/palermo\|Derby di Sicilia (Catania – Palermo)]]** | Serie A, Serie B, Serie C, Coppa Italia | **82** *(+ Coppe reg.)* | [[02-cronistoria/partite-storiche/2008-2009/palermo-catania-0-4\|Palermo - Catania 0-4 (2009)]] e [[02-cronistoria/partite-storiche/2010-2011/catania-palermo-4-0\|Catania - Palermo 4-0 (2011)]] |
 | **[[02-cronistoria/partite-storiche/precedenti/salernitana\|Precedenti Catania – Salernitana]]** | Serie B, Serie C / Prima Divisione, Coppa Italia | **48** | Sfide promozione e scontri diretti al Cibali e all'Arechi |
 | **[[02-cronistoria/partite-storiche/precedenti/inter\|Precedenti Catania – Inter]]** | Serie A, Coppa Italia | **31** *(+ Coppe)* | [[02-cronistoria/partite-storiche/1960-1961/catania-inter-2-0\|Catania - Inter 2-0 (1961)]] e [[02-cronistoria/partite-storiche/2009-2010/catania-inter-3-1\|Catania - Inter 3-1 (2010)]] |
-| **[[02-cronistoria/partite-storiche/precedenti/casarano\|Precedenti Catania – Casarano]]** | Serie C1, Serie C | **20** | Classiche degli anni '80 e '90 in terza serie |
+| **[[02-cronistoria/partite-storiche/precedenti/casarano\|Precedenti Catania – Casarano]]** | Serie C1, Serie C | **21** | Classiche degli anni '80 e '90 in terza serie |
 | **[[02-cronistoria/partite-storiche/precedenti/atalanta-u23\|Precedenti Catania – Atalanta U23]]** | Serie C (Campionato e Play-off) | **4** | Secondo Turno Nazionale Play-off Serie C 2023-2024 |
 
 ---
@@ -157,5 +157,5 @@ Per l'analisi dettagliata dei singoli incroci storici, consulta le schede monogr
 ## Fonti e Metodologia
 
 1. **Antonio Buemi, Carlo Fontanelli, Roberto Quartarone, Alessandro Russo, Filippo Solarino**, *Tutto il Catania minuto per minuto (1929–2010)*, GEO Edizioni, Empoli, 2010.
-2. **Archivio Storico Wiki Calcio Catania**, *Spoglio algebrico integrale dei 95 fascicoli stagionali ufficiali (1929–2027)*, aggiornamento alla 15ª giornata della stagione 2026-2027.
+2. **Archivio Storico Wiki Calcio Catania**, *Spoglio algebrico integrale dei 95 fascicoli stagionali ufficiali (1929–2027)*, aggiornamento alla 16ª giornata della stagione 2026-2027.
 3. **Archivio Storico Ufficiale della Lega Serie A, Lega B, Lega Pro e FIGC**, Roma/Milano/Firenze.

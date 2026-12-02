@@ -5,7 +5,7 @@ description: Biografia, presenze e statistiche ufficiali di Andrea Allegretto, d
 slug: 03-tesserati/calciatori/rosa-attuale/andrea-allegretto
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-11-25'
+last_verified_date: '2026-12-02'
 role: Difensore
 current_squad: true
 total_appearances: 38
@@ -60,7 +60,7 @@ total_goals: 1
 total_assists: 0
 minutes_played: 2394
 locked: true
-locked_date: '2026-11-25'
+locked_date: '2026-12-02'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 492786
 ---

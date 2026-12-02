@@ -5,7 +5,7 @@ description: Biografia, presenze e statistiche ufficiali di Kaleb Jiménez, cent
 slug: 03-tesserati/calciatori/archivio/g-l/kaleb-jimenez
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-11-25'
+last_verified_date: '2026-12-02'
 role: Centrocampista
 total_appearances: 77
 seasons_count: 3
@@ -51,7 +51,7 @@ total_goals: 11
 total_assists: 11
 minutes_played: 4933
 locked: true
-locked_date: '2026-11-25'
+locked_date: '2026-12-02'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 724437
 ---

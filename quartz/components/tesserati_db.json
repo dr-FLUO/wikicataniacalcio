@@ -2007,7 +2007,7 @@
     "i": "B",
     "r": "Attaccante",
     "cr": "Attaccante",
-    "a": 38,
+    "a": 39,
     "s": 2,
     "u": "03-tesserati/calciatori/rosa-attuale/giovanni-bruzzaniti",
     "img": "assets/images/calciatori/giovanni-bruzzaniti.jpg"
@@ -2370,7 +2370,7 @@
     "i": "C",
     "r": "Centrocampista",
     "cr": "Centrocampista",
-    "a": 7,
+    "a": 8,
     "s": 1,
     "u": "03-tesserati/calciatori/archivio/d-f/fabrizio-caligara",
     "img": "assets/images/calciatori/fabrizio-caligara.jpg"
@@ -3063,7 +3063,7 @@
     "i": "C",
     "r": "Attaccante",
     "cr": "Attaccante",
-    "a": 38,
+    "a": 39,
     "s": 2,
     "u": "03-tesserati/calciatori/archivio/s-z/salvatore-caturano",
     "img": "assets/images/calciatori/salvatore-caturano.jpg"
@@ -3085,7 +3085,7 @@
     "i": "C",
     "r": "Centrocampista",
     "cr": "Centrocampista",
-    "a": 12,
+    "a": 13,
     "s": 1,
     "u": "03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti",
     "img": "assets/images/calciatori/nicolò-cavuoti.jpg"
@@ -3338,7 +3338,7 @@
     "i": "C",
     "r": "Attaccante esterno / Ala sinistra",
     "cr": "Centrocampista",
-    "a": 70,
+    "a": 71,
     "s": 3,
     "u": "03-tesserati/calciatori/rosa-attuale/emanuele-cicerelli",
     "img": "assets/images/calciatori/emanuele-cicerelli.jpg"
@@ -3415,7 +3415,7 @@
     "i": "C",
     "r": "Attaccante",
     "cr": "Attaccante",
-    "a": 14,
+    "a": 15,
     "s": 1,
     "u": "03-tesserati/calciatori/rosa-attuale/massimo-coda",
     "img": "assets/images/calciatori/massimo-coda.jpg"
@@ -3646,7 +3646,7 @@
     "i": "C",
     "r": "Centrocampista",
     "cr": "Centrocampista",
-    "a": 42,
+    "a": 43,
     "s": 2,
     "u": "03-tesserati/calciatori/rosa-attuale/andrea-corbari",
     "img": "assets/images/calciatori/andrea-corbari.jpg"
@@ -4955,7 +4955,7 @@
     "i": "D",
     "r": "Portiere",
     "cr": "Portiere",
-    "a": 73,
+    "a": 74,
     "s": 3,
     "u": "03-tesserati/calciatori/rosa-attuale/andrea-dini",
     "img": "assets/images/calciatori/andrea-dini.jpg"
@@ -5054,7 +5054,7 @@
     "i": "D",
     "r": "Difensore",
     "cr": "Difensore",
-    "a": 47,
+    "a": 48,
     "s": 2,
     "u": "03-tesserati/calciatori/rosa-attuale/daniele-donnarumma",
     "img": "assets/images/calciatori/daniele-donnarumma.jpg"
@@ -7023,7 +7023,7 @@
     "i": "I",
     "r": "Difensore",
     "cr": "Difensore",
-    "a": 69,
+    "a": 70,
     "s": 3,
     "u": "03-tesserati/calciatori/rosa-attuale/mario-ierardi",
     "img": "assets/images/calciatori/mario-ierardi.jpg"
@@ -7089,7 +7089,7 @@
     "i": "I",
     "r": "Attaccante",
     "cr": "Attaccante",
-    "a": 12,
+    "a": 13,
     "s": 1,
     "u": "03-tesserati/calciatori/archivio/p-r/roberto-insigne",
     "img": "assets/images/calciatori/roberto-insigne.jpg"
@@ -7848,7 +7848,7 @@
     "i": "L",
     "r": "Esterno di centrocampo / Cursore sinistro",
     "cr": "Centrocampista",
-    "a": 79,
+    "a": 80,
     "s": 3,
     "u": "03-tesserati/calciatori/rosa-attuale/gabriel-lunetta",
     "img": "assets/images/calciatori/gabriel-lunetta.jpg"
@@ -10642,7 +10642,7 @@
     "i": "P",
     "r": "Difensore",
     "cr": "Difensore",
-    "a": 11,
+    "a": 12,
     "s": 1,
     "u": "03-tesserati/calciatori/rosa-attuale/marco-perrotta",
     "img": "assets/images/calciatori/marco-perrotta.jpg"
@@ -11489,7 +11489,7 @@
     "i": "Q",
     "r": "Regista / Mediano metodista / Difensore centrale",
     "cr": "Difensore",
-    "a": 129,
+    "a": 130,
     "s": 4,
     "u": "03-tesserati/calciatori/rosa-attuale/alessandro-quaini",
     "img": "assets/images/calciatori/alessandro-quaini.jpg"
@@ -11533,7 +11533,7 @@
     "i": "R",
     "r": "Difensore",
     "cr": "Difensore",
-    "a": 54,
+    "a": 55,
     "s": 3,
     "u": "03-tesserati/calciatori/rosa-attuale/alessandro-raimo",
     "img": "assets/images/calciatori/alessandro-raimo.jpg"
@@ -14085,7 +14085,7 @@
     "i": "V",
     "r": "Centrocampista",
     "cr": "Centrocampista",
-    "a": 13,
+    "a": 14,
     "s": 1,
     "u": "03-tesserati/calciatori/archivio/a-c/andrea-vallocchia",
     "img": "assets/images/calciatori/andrea-vallocchia.jpg"

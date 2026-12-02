@@ -1,12 +1,12 @@
 ---
 title: Rosa Ufficiale Catania Football Club (2026–2027)
 description: Organigramma tecnico con Emilio Longo, ruoli, numeri di maglia, presenze,
-  reti, assist e minutaggio aggiornati alla 15ª giornata (25 novembre 2026) dei calciatori
+  reti, assist e minutaggio aggiornati alla 16ª giornata (2 dicembre 2026) dei calciatori
   del Catania FC in Serie C (Girone C).
 slug: 03-tesserati/calciatori/rosa-attuale
 entity_type: section_index
 status: verified
-last_verified_date: '2026-11-25'
+last_verified_date: '2026-12-02'
 tags:
 - catania-fc
 - rosa-attuale
@@ -21,7 +21,7 @@ sources:
   publisher: Transfermarkt GmbH & Co. KG
   year: 2026
   url: https://www.transfermarkt.it/catania-fc/leistungsdaten/verein/1627/reldata/%262026/plus/1
-  reference: Statistiche individuali (presenze, reti, assist, cartellini e minutaggio) aggiornate al 25 novembre 2026
+  reference: Statistiche individuali (presenze, reti, assist, cartellini e minutaggio) aggiornate al 2 dicembre 2026
 - author: Catania Football Club
   title: Organigramma e Rosa Ufficiale di Prima Squadra 2026-2027
   publisher: Ufficio Stampa Catania FC, Catania
@@ -43,7 +43,7 @@ aliases:
 
 Benvenuti nella sezione ufficiale dedicata alla **Prima Squadra del Catania Football Club** (matricola FIGC 955013), guidata dal tecnico **[[03-tesserati/allenatori/emilio-longo|Emilio Longo]]** nel campionato professionistico di **Serie C (Girone C)**.
 
-> **Aggiornamento Statistico:** Tutti i dati di rendimento (presenze complessive tra Serie C e Coppe, reti, assist e minuti giocati) sono aggiornati al **25 novembre 2026** (all'indomani della 15ª giornata di campionato *Catania – Bari 0–0*).
+> **Aggiornamento Statistico:** Tutti i dati di rendimento (presenze complessive tra Serie C e Coppe, reti, assist e minuti giocati) sono aggiornati al **2 dicembre 2026** (all'indomani della 16ª giornata di campionato *Casarano – Catania 1–1*).
 
 ---
 
@@ -65,9 +65,9 @@ Benvenuti nella sezione ufficiale dedicata alla **Prima Squadra del Catania Foot
 
 | Num | Calciatore | Nazionalità | Anno | Pres. / Gol Subiti (CS) 26-27 | Minuti | Note e Ruolo in Rosa |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **57** | [[03-tesserati/calciatori/rosa-attuale/andrea-dini\|Andrea Dini]] | Italia | 1996 | **13** / -12 (5 CS) | 1.170' | Portiere titolare (11 pres. e 5 clean sheet in Serie C) |
+| **57** | [[03-tesserati/calciatori/rosa-attuale/andrea-dini\|Andrea Dini]] | Italia | 1996 | **14** / -13 (5 CS) | 1.260' | Portiere titolare (12 pres. e 5 clean sheet in Serie C) |
 | **1** | [[03-tesserati/calciatori/rosa-attuale/filippo-rinaldi\|Filippo Rinaldi]] | Italia | 2002 | **5** / -8 (1 CS) | 450' | Portiere in prestito dal Parma (4 pres. in Serie C, 1 in Coppa Italia) |
-| **66** | [[03-tesserati/calciatori/rosa-attuale/christian-de-falco\|Christian De Falco]] | Italia | 2006 | **0** / 0 | 0' | Terzo portiere, ingaggiato dall'Igea Virtus (4 convocazioni) |
+| **66** | [[03-tesserati/calciatori/rosa-attuale/christian-de-falco\|Christian De Falco]] | Italia | 2006 | **0** / 0 | 0' | Terzo portiere, ingaggiato dall'Igea Virtus (5 convocazioni) |
 
 > **Aggregato dalle giovanili:** **#12 Mauro Emmanuele** (POR, convocato in panchina alla 15ª giornata contro il Bari, 0 presenze).
 
@@ -77,15 +77,15 @@ Benvenuti nella sezione ufficiale dedicata alla **Prima Squadra del Catania Foot
 
 | Num | Calciatore | Nazionalità | Anno | Pres. / Reti / Assist 26-27 | Minuti | Note e Rendimento Stagionale |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **68** | [[03-tesserati/calciatori/rosa-attuale/mario-ierardi\|Mario Ierardi]] | Italia | 1998 | **14** / **2** / 0 | 1.191' | Difensore centrale, a segno a Picerno e al 93' a Caserta |
+| **68** | [[03-tesserati/calciatori/rosa-attuale/mario-ierardi\|Mario Ierardi]] | Italia | 1998 | **15** / **2** / 0 | 1.281' | Difensore centrale, a segno a Picerno e al 93' a Caserta |
 | **32** | [[03-tesserati/calciatori/rosa-attuale/edoardo-masciangelo\|Edoardo Masciangelo]] | Italia | 1996 | **13** / 0 / **4** | 719' | Esterno mancino, miglior uomo-assist del reparto (4 assist) |
-| **5** | [[03-tesserati/calciatori/rosa-attuale/marco-perrotta\|Marco Perrotta]] | Italia | 1994 | **11** / 0 / 0 | 872' | Centrale difensivo mancino d'esperienza |
+| **5** | [[03-tesserati/calciatori/rosa-attuale/marco-perrotta\|Marco Perrotta]] | Italia | 1994 | **12** / 0 / 0 | 917' | Centrale difensivo mancino d'esperienza |
 | **15** | [[03-tesserati/calciatori/rosa-attuale/matteo-di-gennaro\|Matteo Di Gennaro]] | Italia | 1994 | **9** / 0 / 0 | 736' | Pilastro centrale della retroguardia (9 gare da titolare in C) |
 | **2** | [[03-tesserati/calciatori/rosa-attuale/gabriele-pagliai\|Gabriele Pagliai]] | Italia | 2002 | **9** / 0 / 0 | 518' | Terzino destro in prestito dall'Ascoli |
+| **20** | [[03-tesserati/calciatori/rosa-attuale/daniele-donnarumma\|Daniele Donnarumma]] | Italia | 1992 | **9** / 0 / 0 | 470' | Terzino/esterno sinistro d'esperienza |
 | **6** | [[03-tesserati/calciatori/rosa-attuale/andrea-allegretto\|Andrea Allegretto]] | Italia | 2001 | **8** / **1** / 0 | 651' | Difensore centrale di marcatura, gol a Potenza |
 | **35** | [[03-tesserati/calciatori/archivio/d-f/eddy-cabianca\|Eddy Cabianca]] | Italia | 2003 | **8** / **1** / 0 | 553' | Difensore in prestito dalla Cremonese, gol ad Altamura |
-| **20** | [[03-tesserati/calciatori/rosa-attuale/daniele-donnarumma\|Daniele Donnarumma]] | Italia | 1992 | **8** / 0 / 0 | 380' | Terzino/esterno sinistro d'esperienza |
-| **19** | [[03-tesserati/calciatori/rosa-attuale/alessandro-raimo\|Alessandro Raimo]] | Italia | 1999 | **5** / 0 / 0 | 274' | Cursore di fascia destra |
+| **19** | [[03-tesserati/calciatori/rosa-attuale/alessandro-raimo\|Alessandro Raimo]] | Italia | 1999 | **6** / 0 / 0 | 319' | Cursore di fascia destra |
 
 ---
 
@@ -93,15 +93,15 @@ Benvenuti nella sezione ufficiale dedicata alla **Prima Squadra del Catania Foot
 
 | Num | Calciatore | Nazionalità | Anno | Pres. / Reti / Assist 26-27 | Minuti | Note e Rendimento Stagionale |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **16** | [[03-tesserati/calciatori/rosa-attuale/alessandro-quaini\|Alessandro Quaini]] | Italia | 1998 | **18** / 0 / **2** | 1.477' | Stakanovista della rosa (18 presenze su 18), 2 assist |
-| **23** | [[03-tesserati/calciatori/rosa-attuale/gabriel-lunetta\|Gabriel Lunetta]] | Italia | 1996 | **16** / **1** / **2** | 854' | Esterno a tutta fascia, 1 gol al Cosenza e 2 assist |
-| **4** | [[03-tesserati/calciatori/archivio/a-c/andrea-vallocchia\|Andrea Vallocchia]] | Italia | 1997 | **13** / 0 / **1** | 902' | Mediano d'ordine e sostanza, 13 presenze in Serie C |
-| **18** | [[03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti\|Nicolò Cavuoti]] | Italia | 2003 | **12** / **2** / **2** | 727' | Trequartista/mezzala, 2 reti (Picerno, Giugliano) e 2 assist |
-| **30** | [[03-tesserati/calciatori/rosa-attuale/andrea-corbari\|Andrea Corbari]] | Italia | 1994 | **9** / 0 / **1** | 410' | Centrocampista d'inserimento, 1 assist |
-| **8** | [[03-tesserati/calciatori/archivio/d-f/fabrizio-caligara\|Fabrizio Caligara]] | Italia | 2000 | **7** / 0 / 0 | 310' | Centrocampista mancino prelevato dal Sassuolo |
+| **16** | [[03-tesserati/calciatori/rosa-attuale/alessandro-quaini\|Alessandro Quaini]] | Italia | 1998 | **19** / 0 / **2** | 1.567' | Stakanovista della rosa (19 presenze su 19), 2 assist |
+| **23** | [[03-tesserati/calciatori/rosa-attuale/gabriel-lunetta\|Gabriel Lunetta]] | Italia | 1996 | **17** / **1** / **2** | 934' | Esterno a tutta fascia, 1 gol al Cosenza e 2 assist |
+| **4** | [[03-tesserati/calciatori/archivio/a-c/andrea-vallocchia\|Andrea Vallocchia]] | Italia | 1997 | **14** / 0 / **1** | 982' | Mediano d'ordine e sostanza, 14 presenze in Serie C |
+| **18** | [[03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti\|Nicolò Cavuoti]] | Italia | 2003 | **13** / **2** / **2** | 780' | Trequartista/mezzala, 2 reti (Picerno, Giugliano) e 2 assist |
+| **30** | [[03-tesserati/calciatori/rosa-attuale/andrea-corbari\|Andrea Corbari]] | Italia | 1994 | **10** / 0 / **1** | 420' | Centrocampista d'inserimento, 1 assist |
+| **8** | [[03-tesserati/calciatori/archivio/d-f/fabrizio-caligara\|Fabrizio Caligara]] | Italia | 2000 | **8** / 0 / 0 | 400' | Centrocampista mancino prelevato dal Sassuolo |
 | **28** | [[03-tesserati/calciatori/rosa-attuale/emanuele-torrasi\|Emanuele Torrasi]] | Italia | 1999 | **5** / 0 / 0 | 271' | Regista di geometria |
 | **27** | [[03-tesserati/calciatori/rosa-attuale/tommaso-di-marco\|Tommaso Di Marco]] | Italia | 2003 | **1** / 0 / 0 | 40' | Mezzala dinamica in prestito dal Torino |
-| **76** | [[03-tesserati/calciatori/rosa-attuale/catello-amendola\|Catello Amendola]] | Italia | 2006 | **0** / 0 / 0 | 0' | Giovane mediano ex Sassuolo (10 convocazioni) |
+| **76** | [[03-tesserati/calciatori/rosa-attuale/catello-amendola\|Catello Amendola]] | Italia | 2006 | **0** / 0 / 0 | 0' | Giovane mediano ex Sassuolo (11 convocazioni) |
 | **—** | [[03-tesserati/calciatori/rosa-attuale/salvatore-aloi\|Salvatore Aloi]] | Italia | 1996 | **0** / 0 / 0 | 0' | Centrocampista in rosa (nessuna convocazione) |
 
 ---
@@ -110,12 +110,12 @@ Benvenuti nella sezione ufficiale dedicata alla **Prima Squadra del Catania Foot
 
 | Num | Calciatore | Nazionalità | Anno | Pres. / Reti / Assist 26-27 | Minuti | Note e Rendimento Stagionale |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **10** | [[03-tesserati/calciatori/rosa-attuale/emanuele-cicerelli\|Emanuele Cicerelli]] | Italia | 1994 | **18** / **6** / **4** | 1.466' | **Capocannoniere stagionale (5 in C + 1 in Coppa Italia) e 4 assist** |
-| **7** | [[03-tesserati/calciatori/rosa-attuale/giovanni-bruzzaniti\|Giovanni Bruzzaniti]] | Italia | 2000 | **16** / **2** / **2** | 1.020' | Ala offensiva, reti a Picerno e col Sorrento + 2 assist |
-| **9** | [[03-tesserati/calciatori/rosa-attuale/massimo-coda\|Massimo Coda]] | Italia | 1988 | **14** / **4** / **1** | 627' | **Bomber principe (4 gol in Serie C: Crotone, Altamura, 2 Giugliano)** |
-| **94** | [[03-tesserati/calciatori/archivio/p-r/roberto-insigne\|Roberto Insigne]] | Italia | 1994 | **12** / **3** / **1** | 468' | Fantasista mancino, 3 gol in Serie C (Cosenza, Crotone, Altamura) |
+| **10** | [[03-tesserati/calciatori/rosa-attuale/emanuele-cicerelli\|Emanuele Cicerelli]] | Italia | 1994 | **19** / **6** / **4** | 1.556' | **Capocannoniere stagionale (5 in C + 1 in Coppa Italia) e 4 assist** |
+| **7** | [[03-tesserati/calciatori/rosa-attuale/giovanni-bruzzaniti\|Giovanni Bruzzaniti]] | Italia | 2000 | **17** / **2** / **2** | 1.057' | Ala offensiva, reti a Picerno e col Sorrento + 2 assist |
+| **9** | [[03-tesserati/calciatori/rosa-attuale/massimo-coda\|Massimo Coda]] | Italia | 1988 | **15** / **5** / **1** | 648' | **Bomber di campionato (5 gol in Serie C: Crotone, Altamura, 2 Giugliano, Casarano)** |
+| **94** | [[03-tesserati/calciatori/archivio/p-r/roberto-insigne\|Roberto Insigne]] | Italia | 1994 | **13** / **3** / **1** | 537' | Fantasista mancino, 3 gol in Serie C (Cosenza, Crotone, Altamura) |
+| **11** | [[03-tesserati/calciatori/archivio/s-z/salvatore-caturano\|Salvatore Caturano]] | Italia | 1990 | **10** / **1** / 0 | 252' | Punta d'esperienza, a segno su rigore contro il Giugliano |
 | **21** | [[03-tesserati/calciatori/rosa-attuale/michael-liguori\|Michael Liguori]] | Italia | 1999 | **9** / **1** / **1** | 246' | Esterno offensivo, a segno nel 6-0 al Giugliano |
-| **11** | [[03-tesserati/calciatori/archivio/s-z/salvatore-caturano\|Salvatore Caturano]] | Italia | 1990 | **9** / **1** / 0 | 242' | Punta d'esperienza, a segno su rigore contro il Giugliano |
 | **99** | [[03-tesserati/calciatori/rosa-attuale/flavio-russo\|Flavio Russo]] | Italia | 2004 | **7** / **3** / **1** | 499' | Centravanti, 3 reti nelle prime 4 giornate (Inter U23, Cosenza, Scafatese) |
 | **70** | [[03-tesserati/calciatori/rosa-attuale/nicolo-catania\|Nicolò Catania]] | Italia | 2007 | **4** / 0 / 0 | 46' | Prospetto offensivo della cantera etnea (2 pres. in C, 2 in Coppa) |
 

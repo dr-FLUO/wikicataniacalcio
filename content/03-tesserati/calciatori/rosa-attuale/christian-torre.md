@@ -5,7 +5,7 @@ description: Biografia, presenze e statistiche ufficiali di Christian Torre, cen
 slug: 03-tesserati/calciatori/rosa-attuale/christian-torre
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-11-25'
+last_verified_date: '2026-12-02'
 role: Centrocampista
 current_squad: false
 total_appearances: 0
@@ -50,7 +50,7 @@ total_goals: 0
 total_assists: 0
 minutes_played: 0
 locked: true
-locked_date: '2026-11-25'
+locked_date: '2026-12-02'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 1235978
 ---
