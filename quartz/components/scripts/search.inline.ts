@@ -101,6 +101,34 @@ const tokenizeTerm = (term: string) => {
   return tokens.sort((a, b) => b.length - a.length) // always highlight longest terms first
 }
 
+function escapeRegExp(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+}
+
+function escapeHtml(s: string): string {
+  return s
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;")
+}
+
+function highlightToken(tok: string, searchTok: string): string {
+  const regex = new RegExp(escapeRegExp(searchTok), "gi")
+  let out = ""
+  let lastIdx = 0
+  let match: RegExpExecArray | null
+  while ((match = regex.exec(tok)) !== null) {
+    if (match[0].length === 0) break
+    out += escapeHtml(tok.slice(lastIdx, match.index))
+    out += `<span class="highlight">${escapeHtml(match[0])}</span>`
+    lastIdx = match.index + match[0].length
+  }
+  out += escapeHtml(tok.slice(lastIdx))
+  return out
+}
+
 function highlight(searchTerm: string, text: string, trim?: boolean) {
   const tokenizedTerms = tokenizeTerm(searchTerm)
   let tokenizedText = text.split(/\s+/).filter((t) => t !== "")
@@ -132,12 +160,11 @@ function highlight(searchTerm: string, text: string, trim?: boolean) {
     .map((tok) => {
       // see if this tok is prefixed by any search terms
       for (const searchTok of tokenizedTerms) {
-        if (tok.toLowerCase().includes(searchTok.toLowerCase())) {
-          const regex = new RegExp(searchTok.toLowerCase(), "gi")
-          return tok.replace(regex, `<span class="highlight">$&</span>`)
+        if (searchTok && tok.toLowerCase().includes(searchTok.toLowerCase())) {
+          return highlightToken(tok, searchTok)
         }
       }
-      return tok
+      return escapeHtml(tok)
     })
     .join(" ")
 
@@ -160,8 +187,9 @@ function highlightHTML(searchTerm: string, el: HTMLElement) {
 
   const highlightTextNodes = (node: Node, term: string) => {
     if (node.nodeType === Node.TEXT_NODE) {
+      if (!term) return
       const nodeText = node.nodeValue ?? ""
-      const regex = new RegExp(term.toLowerCase(), "gi")
+      const regex = new RegExp(escapeRegExp(term.toLowerCase()), "gi")
       const matches = nodeText.match(regex)
       if (!matches || matches.length === 0) return
       const spanContainer = document.createElement("span")
@@ -352,7 +380,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug) {
     return {
       id,
       slug,
-      title: item ? (searchType === "tags" ? item.title : highlight(term, item.title ?? "")) : "",
+      title: item ? (searchType === "tags" ? escapeHtml(item.title ?? "") : highlight(term, item.title ?? "")) : "",
       content: item ? highlight(term, item.content ?? "", true) : "",
       tags: item ? highlightTags(term.substring(1), item.tags) : [],
     }
@@ -365,10 +393,11 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug) {
 
     return tags
       .map((tag) => {
+        const safeTag = escapeHtml(tag)
         if (tag.toLowerCase().includes(term.toLowerCase())) {
-          return `<li><p class="match-tag">#${tag}</p></li>`
+          return `<li><p class="match-tag">#${safeTag}</p></li>`
         } else {
-          return `<li><p>#${tag}</p></li>`
+          return `<li><p>#${safeTag}</p></li>`
         }
       })
       .slice(0, numTagResults)

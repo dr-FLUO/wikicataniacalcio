@@ -8,7 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      "Contratto Dati (SCHEMA.md)": "https://github.com/wikicalciocatania/wiki",
+      "Contratto Dati (SCHEMA.md)": "https://github.com/dr-FLUO/wikicataniacalcio/blob/main/SCHEMA.md",
     },
   }),
 }

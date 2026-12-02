@@ -17,7 +17,7 @@ import {
 import { defaultListPageLayout, sharedPageComponents } from "../../../quartz.layout"
 import { FolderContent, TesseratiArchive } from "../../components"
 import { write } from "./helpers"
-import { i18n, TRANSLATIONS } from "../../i18n"
+import { TRANSLATIONS } from "../../i18n"
 import { BuildCtx } from "../../util/ctx"
 import { StaticResources } from "../../util/resources"
 import { getEditorialFolderInfo } from "../../util/editorialFolders"
@@ -63,7 +63,7 @@ async function* processFolderInfo(
 function computeFolderInfo(
   folders: Set<SimpleSlug>,
   content: ProcessedContent[],
-  locale: keyof typeof TRANSLATIONS,
+  _locale: keyof typeof TRANSLATIONS,
 ): Record<SimpleSlug, ProcessedContent> {
   // First, map any real index.md file to its folder
   const realFolderFiles: Record<string, ProcessedContent> = {}
@@ -73,7 +73,7 @@ function computeFolderInfo(
 
     // Check if this file is an index.md
     if (filePath.endsWith("index.md") || rawSlug.endsWith("/index") || rawSlug === "index") {
-      let folderKey = stripSlashes(simplifySlug(rawSlug)) as SimpleSlug
+      let folderKey = stripSlashes(simplifySlug(rawSlug as FullSlug)) as SimpleSlug
       const match = filePath.match(/content\/(.*?)\/index\.md$/)
       if (match) {
         folderKey = match[1] as SimpleSlug

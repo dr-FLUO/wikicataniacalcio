@@ -1,7 +1,8 @@
-import { FullSlug, isRelativeURL, joinSegments, resolveRelative, simplifySlug } from "../../util/path"
+import { FullSlug, isRelativeURL, joinSegments, simplifySlug } from "../../util/path"
 import { QuartzEmitterPlugin } from "../types"
 import { write } from "./helpers"
 import { BuildCtx } from "../../util/ctx"
+import { escapeHTML } from "../../util/escape"
 import { VFile } from "vfile"
 import path from "path"
 
@@ -19,24 +20,26 @@ async function* processFile(ctx: BuildCtx, file: VFile) {
 
     if (aliasTargetSlug === fullSlug) continue
 
-    const redirUrl = resolveRelative(aliasTargetSlug, ogSlug)
     const rootRelUrl = ("/" + (ogSlug === "index" ? "" : ogSlug)).replace(/\/+/g, "/")
     const canonicalUrl = base ? `https://${joinSegments(base, encodeURI(ogSlug))}` : rootRelUrl
+    const safeSlug = escapeHTML(ogSlug)
+    const safeCanonical = escapeHTML(canonicalUrl)
+    const safeRootRel = escapeHTML(rootRelUrl)
     const htmlContent = `
         <!DOCTYPE html>
         <html lang="it">
         <head>
-        <title>${ogSlug}</title>
-        <link rel="canonical" href="${canonicalUrl}">
+        <title>${safeSlug}</title>
+        <link rel="canonical" href="${safeCanonical}">
         <meta name="robots" content="noindex">
         <meta charset="utf-8">
-        <meta http-equiv="refresh" content="0; url=${rootRelUrl}">
+        <meta http-equiv="refresh" content="0; url=${safeRootRel}">
         <script>
-          window.location.replace("${rootRelUrl}");
+          window.location.replace(${JSON.stringify(rootRelUrl)});
         </script>
         </head>
         <body>
-          <p>Reindirizzamento in corso verso <a href="${rootRelUrl}">${ogSlug}</a>...</p>
+          <p>Reindirizzamento in corso verso <a href="${safeRootRel}">${safeSlug}</a>...</p>
         </body>
         </html>
         `

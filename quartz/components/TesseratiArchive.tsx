@@ -212,7 +212,7 @@ const TesseratiArchive: QuartzComponent = ({ fileData }: QuartzComponentProps) =
       <script
         id="tesserati-database-json"
         type="application/json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(tesseratiDb) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(tesseratiDb).replace(/</g, "\\u003c") }}
       />
     </section>
   )
@@ -309,29 +309,45 @@ const clientScript = `
       return results;
     }
 
+    function escapeHtml(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     function renderCard(p) {
-      var href = baseDir + '/' + p.u;
-      var roleClass = p.cr.toLowerCase();
+      var safeBase = escapeHtml(baseDir);
+      var safeSlug = escapeHtml(p.u);
+      var href = safeBase + '/' + safeSlug;
+      var roleClass = escapeHtml(String(p.cr || '').toLowerCase());
+      var safeCognome = escapeHtml(p.c);
+      var safeNome = escapeHtml(p.n);
+      var safeCr = escapeHtml(p.cr);
+      var safeApps = escapeHtml(p.a);
+      var safeSeasons = escapeHtml(p.s);
       var avatarHtml = '';
       if (p.img) {
-        avatarHtml = '<img src=\"' + baseDir + '/' + p.img + '\" alt=\"' + p.n + ' ' + p.c + '\" loading=\"lazy\" class=\"tess-card__img\" />';
+        avatarHtml = '<img src=\"' + safeBase + '/' + escapeHtml(p.img) + '\" alt=\"' + safeNome + ' ' + safeCognome + '\" loading=\"lazy\" class=\"tess-card__img\" />';
       } else {
-        var init = p.c.charAt(0) + (p.n ? p.n.charAt(0) : '');
+        var init = escapeHtml(String(p.c || '').charAt(0) + (p.n ? String(p.n).charAt(0) : ''));
         avatarHtml = '<div class=\"tess-card__initials tess-card__initials--' + roleClass + '\">' + init + '</div>';
       }
 
-      var seasonsHtml = p.s > 1 ? '<span class=\"tess-badge tess-badge--seasons\">' + p.s + ' stag.</span>' : '';
+      var seasonsHtml = p.s > 1 ? '<span class=\"tess-badge tess-badge--seasons\">' + safeSeasons + ' stag.</span>' : '';
 
-      return '<a href=\"' + href + '\" class=\"tess-card\" data-slug=\"' + p.u + '\">' +
+      return '<a href=\"' + href + '\" class=\"tess-card\" data-slug=\"' + safeSlug + '\">' +
         '<div class=\"tess-card__avatar\">' + avatarHtml + '</div>' +
         '<div class=\"tess-card__body\">' +
           '<div class=\"tess-card__name\">' +
-            '<span class=\"tess-card__cognome\">' + p.c + '</span>' +
-            (p.n ? '<span class=\"tess-card__nome\">' + p.n + '</span>' : '') +
+            '<span class=\"tess-card__cognome\">' + safeCognome + '</span>' +
+            (p.n ? '<span class=\"tess-card__nome\">' + safeNome + '</span>' : '') +
           '</div>' +
           '<div class=\"tess-card__tags\">' +
-            '<span class=\"tess-badge tess-badge--' + roleClass + '\">' + p.cr + '</span>' +
-            '<span class=\"tess-badge tess-badge--apps\">' + p.a + ' presenze</span>' +
+            '<span class=\"tess-badge tess-badge--' + roleClass + '\">' + safeCr + '</span>' +
+            '<span class=\"tess-badge tess-badge--apps\">' + safeApps + ' presenze</span>' +
             seasonsHtml +
           '</div>' +
         '</div>' +

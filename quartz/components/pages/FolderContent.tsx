@@ -15,14 +15,10 @@ import { stripRedundantBodyH1 } from "../../util/seo"
 interface FolderContentOptions {
   showFolderCount: boolean
   showSubfolders: boolean
+  sort?: (f1: QuartzPluginData, f2: QuartzPluginData) => number
 }
 
-const defaultOptions: FolderContentOptions = {
-  showFolderCount: true,
-  showSubfolders: true,
-}
-
-function countLeaves(node: FileTrieNode): number {
+function countLeaves(node: FileTrieNode<any>): number {
   let count = 0
   for (const child of node.children) {
     if (!child.isFolder && child.data && child.slugSegment !== "index") {
@@ -34,7 +30,7 @@ function countLeaves(node: FileTrieNode): number {
   return count
 }
 
-function collectAllLeaves(node: FileTrieNode): QuartzPluginData[] {
+function collectAllLeaves(node: FileTrieNode<any>): QuartzPluginData[] {
   const leaves: QuartzPluginData[] = []
   for (const child of node.children) {
     if (!child.isFolder && child.data && child.slugSegment !== "index") {
@@ -64,11 +60,9 @@ function getBadgeInfo(entityType: string = "", slug: string = ""): { label: stri
   return { label: "SCHEDA UFFICIALE", cls: "dirigente" }
 }
 
-export default ((opts?: Partial<FolderContentOptions>) => {
-  const options: FolderContentOptions = { ...defaultOptions, ...opts }
-
+export default ((_opts?: Partial<FolderContentOptions>) => {
   const FolderContent: QuartzComponent = (props: QuartzComponentProps) => {
-    const { tree, fileData, allFiles, cfg } = props
+    const { tree, fileData, allFiles } = props
     const currentSlug = fileData.slug ?? ""
 
     if (
@@ -196,7 +190,7 @@ export default ((opts?: Partial<FolderContentOptions>) => {
             </h2>
             <div class="nfc-cards-grid">
               {displayDocs.map((doc) => {
-                const fm = doc.frontmatter ?? {}
+                const fm: Record<string, any> = doc.frontmatter ?? {}
                 const title = fm.title ?? doc.slug ?? ""
                 const desc = fm.description ?? doc.description ?? "Scheda monografica dell'archivio storico di Wiki Catania Calcio."
                 const entityType = fm.entity_type ?? ""

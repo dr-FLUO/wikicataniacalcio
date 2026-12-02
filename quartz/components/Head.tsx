@@ -120,6 +120,11 @@ export default (() => {
           name="robots"
           content={noIndex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1"}
         />
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
+        <meta
+          http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cloud.umami.is; connect-src 'self' https://cloud.umami.is https://gateway.umami.is https://script.google.com https://script.googleusercontent.com; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://script.google.com;"
+        />
         <script
           dangerouslySetInnerHTML={{
             __html: `

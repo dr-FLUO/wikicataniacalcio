@@ -93,7 +93,7 @@ export function simplifySlug(fp: FullSlug): SimpleSlug {
   if (res.length === 0) {
     return "/" as SimpleSlug
   }
-  return (isFolder ? `${res}/` : res) as SimpleSlug
+  return (isFolder && !res.endsWith("/") ? `${res}/` : res) as SimpleSlug
 }
 
 export function transformInternalLink(link: string): RelativeURL {

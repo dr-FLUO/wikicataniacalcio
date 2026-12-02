@@ -1385,12 +1385,12 @@ const MagazineHome: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         <script
           type="application/json"
           id="nfc-cover-pool"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(COVER_STORIES_POOL) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(COVER_STORIES_POOL).replace(/</g, "\\u003c") }}
         />
         <script
           type="application/json"
           id="nfc-numbers-pool"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(NUMBERS_POOL) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(NUMBERS_POOL).replace(/</g, "\\u003c") }}
         />
         <script
           dangerouslySetInnerHTML={{
@@ -1407,6 +1407,15 @@ const MagazineHome: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     return copy;
   }
 
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
   function renderNumbers(numbers) {
     var strip = document.querySelector(".nfc-numbers-strip");
     if (!strip) return;
@@ -1414,13 +1423,13 @@ const MagazineHome: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     strip.style.opacity = "0.2";
     setTimeout(function() {
       strip.innerHTML = numbers.map(function(stat) {
-        return '<a hr' + 'ef="' + stat.href + '" class="nfc-number-cell" data-stat-id="' + stat.id + '">' +
+        return '<a hr' + 'ef="' + esc(stat.href) + '" class="nfc-number-cell" data-stat-id="' + esc(stat.id) + '">' +
           '<div class="nfc-number-cell__header">' +
-            '<span class="nfc-number-cell__kicker">' + stat.kicker + '</span>' +
+            '<span class="nfc-number-cell__kicker">' + esc(stat.kicker) + '</span>' +
             '<span class="nfc-number-cell__arrow" aria-hidden="true">↗</span>' +
           '</div>' +
-          '<span class="nfc-number-cell__digits">' + stat.digits + '</span>' +
-          '<span class="nfc-number-cell__desc">' + stat.desc + '</span>' +
+          '<span class="nfc-number-cell__digits">' + esc(stat.digits) + '</span>' +
+          '<span class="nfc-number-cell__desc">' + esc(stat.desc) + '</span>' +
         '</a>';
       }).join("");
       strip.style.opacity = "1";
@@ -1447,21 +1456,21 @@ const MagazineHome: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     storiesGrid.style.opacity = "0.2";
     setTimeout(function() {
       storiesGrid.innerHTML = stories.map(function(s) {
-        return '<article class="nfc-story-card" data-story-id="' + s.id + '">' +
-          '<a hr' + 'ef="' + s.href + '" class="nfc-story-card__link">' +
+        return '<article class="nfc-story-card" data-story-id="' + esc(s.id) + '">' +
+          '<a hr' + 'ef="' + esc(s.href) + '" class="nfc-story-card__link">' +
             '<div class="nfc-story-card__media">' +
-              '<img src="' + s.image + '" alt="' + s.title.replace(/"/g, '&quot;') + '" loading="lazy" />' +
+              '<img src="' + esc(s.image) + '" alt="' + esc(s.title) + '" loading="lazy" />' +
               '<div class="nfc-story-card__badge">' +
-                '<span>' + s.category + '</span>' +
-                '<span>' + s.issue + '</span>' +
+                '<span>' + esc(s.category) + '</span>' +
+                '<span>' + esc(s.issue) + '</span>' +
               '</div>' +
             '</div>' +
             '<div class="nfc-story-card__body">' +
-              '<h3 class="nfc-story-card__title">' + s.title + '</h3>' +
-              '<p class="nfc-story-card__excerpt">' + s.excerpt + '</p>' +
+              '<h3 class="nfc-story-card__title">' + esc(s.title) + '</h3>' +
+              '<p class="nfc-story-card__excerpt">' + esc(s.excerpt) + '</p>' +
               '<div class="nfc-story-card__footer">' +
                 '<span class="nfc-story-card__cta">LEGGI IL DOSSIER →</span>' +
-                '<span class="nfc-story-card__credit">' + s.credit + '</span>' +
+                '<span class="nfc-story-card__credit">' + esc(s.credit) + '</span>' +
               '</div>' +
             '</div>' +
           '</a>' +
@@ -1478,14 +1487,14 @@ const MagazineHome: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     portraitsGrid.style.opacity = "0.2";
     setTimeout(function() {
       portraitsGrid.innerHTML = portraits.map(function(p) {
-        return '<a hr' + 'ef="' + p.href + '" class="nfc-portrait-card" data-person-id="' + p.id + '">' +
+        return '<a hr' + 'ef="' + esc(p.href) + '" class="nfc-portrait-card" data-person-id="' + esc(p.id) + '">' +
           '<div class="nfc-portrait-card__img-wrap">' +
-            '<img src="' + p.image + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" />' +
-            '<span class="nfc-portrait-card__stat">' + p.stat + '</span>' +
+            '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" />' +
+            '<span class="nfc-portrait-card__stat">' + esc(p.stat) + '</span>' +
           '</div>' +
           '<div class="nfc-portrait-card__meta">' +
-            '<span class="nfc-portrait-card__name">' + p.name + '</span>' +
-            '<span class="nfc-portrait-card__role">' + p.role + '</span>' +
+            '<span class="nfc-portrait-card__name">' + esc(p.name) + '</span>' +
+            '<span class="nfc-portrait-card__role">' + esc(p.role) + '</span>' +
           '</div>' +
         '</a>';
       }).join("");
@@ -1590,7 +1599,7 @@ const MagazineHome: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         <script
           type="application/json"
           id="nfc-portraits-pool"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PORTRAITS_POOL) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(PORTRAITS_POOL).replace(/</g, "\\u003c") }}
         />
       </section>
 

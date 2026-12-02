@@ -15,6 +15,8 @@ CorrectionForm.afterDOMLoaded = `
 (function () {
   var GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbySEHojmpevpJprs5XUFIcpOjPOfgg0Bpls45DplJIbJSHS3n8kcQtWQbEWHNNNv7Zo/exec";
   var BTN_HTML = '<span class="nfc-btn-icon">■</span> <span>INVIA SEGNALAZIONE</span>';
+  var COOLDOWN_MS = 30000;
+  var COOLDOWN_KEY = "wcc_last_report_ts";
 
   function init() {
     var form = document.getElementById("nfc-correction-form");
@@ -38,6 +40,7 @@ CorrectionForm.afterDOMLoaded = `
       searchParams.get("page") ||
       "";
     if (voce && voce !== "index") {
+      voce = voce.slice(0, 200);
       if (targetInput) targetInput.value = voce;
       if (targetBadge) {
         targetBadge.textContent = "Stai segnalando: " + voce;
@@ -67,8 +70,30 @@ CorrectionForm.afterDOMLoaded = `
         if (msgInput) msgInput.focus();
         return;
       }
+      if (msgVal.length > 2000) {
+        setStatus("error", "<strong>Attenzione:</strong> il messaggio supera il limite massimo di 2.000 caratteri.");
+        if (msgInput) msgInput.focus();
+        return;
+      }
       var pageVal = (targetInput && targetInput.value || "").trim() || "Non specificata";
+      if (pageVal.length > 200) {
+        setStatus("error", "<strong>Attenzione:</strong> il riferimento pagina supera i 200 caratteri.");
+        if (targetInput) targetInput.focus();
+        return;
+      }
       var contactVal = (contactInput && contactInput.value || "").trim() || "Anonimo";
+      if (contactVal.length > 150) {
+        setStatus("error", "<strong>Attenzione:</strong> il campo contatto supera i 150 caratteri.");
+        if (contactInput) contactInput.focus();
+        return;
+      }
+      try {
+        var lastTs = Number(localStorage.getItem(COOLDOWN_KEY) || 0);
+        if (lastTs && Date.now() - lastTs < COOLDOWN_MS) {
+          setStatus("error", "<strong>Attendi qualche secondo:</strong> hai appena inviato una segnalazione. Riprova tra 30 secondi.");
+          return;
+        }
+      } catch (_) {}
 
       if (submitBtn) {
         submitBtn.disabled = true;
@@ -88,6 +113,7 @@ CorrectionForm.afterDOMLoaded = `
         })
       })
         .then(function () {
+          try { localStorage.setItem(COOLDOWN_KEY, String(Date.now())); } catch (_) {}
           setStatus("success", "✓ <strong>Segnalazione inviata!</strong><br>Grazie: la redazione la verificherà e aggiornerà la voce.");
           if (msgInput) msgInput.value = "";
           if (contactInput) contactInput.value = "";
