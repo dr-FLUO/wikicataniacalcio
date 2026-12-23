@@ -2,7 +2,7 @@
 title: Maks Barišič — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Maks Barisic, attaccante del Calcio Catania con 97 presenze e
   10 gol registrati in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/m-o/maks-barišič
+slug: 03-tesserati/calciatori/archivio/m-o/maks-barisic
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-30'
@@ -49,6 +49,7 @@ image_credits:
   year: 2024
   license_type: Creative Commons CC BY-SA 4.0
 aliases:
+- "03-tesserati/calciatori/archivio/m-o/maks-barišič"
 - 03-tesserati/calciatori/archivio/m-o/maks-bari-i
 - 03-tesserati/calciatori/maks-bari-i
 - calciatori/maks-bari-i
@@ -89,9 +90,9 @@ tm_id: 183845
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

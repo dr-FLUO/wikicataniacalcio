@@ -78,9 +78,9 @@ aliases:
       </tr>
       <tr class="nfc-stats-row">
         <th>Partite</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Media Punti</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
     </tbody>
   </table>

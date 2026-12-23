@@ -92,9 +92,9 @@ tm_id: 335143
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

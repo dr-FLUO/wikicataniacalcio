@@ -112,7 +112,7 @@ Totale calciatori censiti in questa sezione: **245**.
 | **Alfredo Napoleoni** | 1958–1959 | 28 | 0 | [[03-tesserati/calciatori/archivio/a-c/alfredo-napoleoni\|Visualizza scheda →]] |
 | **Alfredo Piram** | 1949–1953 | 87 | 0 | [[03-tesserati/calciatori/archivio/a-c/alfredo-piram\|Visualizza scheda →]] |
 | **Alfredo Smirni** | 1990–1991 | 1 | 0 | [[03-tesserati/calciatori/archivio/a-c/alfredo-smirni\|Visualizza scheda →]] |
-| **Alì Lolli** | 2001–2002 | 10 | 0 | [[03-tesserati/calciatori/archivio/a-c/alì-lolli\|Visualizza scheda →]] |
+| **Alì Lolli** | 2001–2002 | 10 | 0 | [[03-tesserati/calciatori/archivio/a-c/ali-lolli\|Visualizza scheda →]] |
 | **Almamy Doumbia** | 2002–2003 | 0 | 0 | [[03-tesserati/calciatori/archivio/a-c/almamy-doumbia\|Visualizza scheda →]] |
 | **Alvaro Biagini** | 1959–1966 | 171 | 13 | [[03-tesserati/calciatori/archivio/a-c/alvaro-biagini\|Visualizza scheda →]] |
 | **Alvaro Bravetti** | 1951–1956 | 160 | 0 | [[03-tesserati/calciatori/archivio/a-c/alvaro-bravetti\|Visualizza scheda →]] |
@@ -238,7 +238,7 @@ Totale calciatori censiti in questa sezione: **245**.
 | **Carmelo Bonanno** | 1995–1996 | 0 | 0 | [[03-tesserati/calciatori/archivio/a-c/carmelo-bonanno\|Visualizza scheda →]] |
 | **Carmelo Castorina** | 1973–1975 | 4 | 0 | [[03-tesserati/calciatori/archivio/a-c/carmelo-castorina\|Visualizza scheda →]] |
 | **Carmelo Forti** | 2023–2026 | 5 | 0 | [[03-tesserati/calciatori/archivio/a-c/carmelo-forti\|Visualizza scheda →]] |
-| **Carmelo Virzì** | 2010–2024 | 18 | 0 | [[03-tesserati/calciatori/archivio/a-c/carmelo-virzì\|Visualizza scheda →]] |
+| **Carmelo Virzì** | 2010–2024 | 18 | 0 | [[03-tesserati/calciatori/archivio/a-c/carmelo-virzi\|Visualizza scheda →]] |
 | **Celestino Celio** | 1956–1957 | 22 | 2 | [[03-tesserati/calciatori/archivio/a-c/celestino-celio\|Visualizza scheda →]] |
 | **Cesar Gustavo Ghezzi** | 1989–1990 | 32 | 4 | [[03-tesserati/calciatori/archivio/a-c/cesar-gustavo-ghezzi\|Visualizza scheda →]] |
 | **Cesar Maximiliano Grabinski** | 2004–2007 | 57 | 2 | [[03-tesserati/calciatori/archivio/a-c/cesar-maximiliano-grabinski\|Visualizza scheda →]] |
@@ -247,7 +247,7 @@ Totale calciatori censiti in questa sezione: **245**.
 | **Chinesinho** | 1963–1965 | 59 | 4 | [[03-tesserati/calciatori/storici/sidney-cunha-cinesinho\|Visualizza scheda →]] |
 | **Christian Bucchi** | 2001–2002 | 16 | 3 | [[03-tesserati/calciatori/archivio/a-c/cristian-bucchi\|Visualizza scheda →]] |
 | **Christian Iannelli** | 2004–2008 | 9 | 0 | [[03-tesserati/calciatori/archivio/a-c/christian-iannelli\|Visualizza scheda →]] |
-| **Christian Nanè** | 1997–2000 | 4 | 0 | [[03-tesserati/calciatori/archivio/a-c/christian-nanè\|Visualizza scheda →]] |
+| **Christian Nanè** | 1997–2000 | 4 | 0 | [[03-tesserati/calciatori/archivio/a-c/christian-nane\|Visualizza scheda →]] |
 | **Christian Terlizzi** | 2007–2011 | 80 | 3 | [[03-tesserati/calciatori/archivio/a-c/christian-terlizzi\|Visualizza scheda →]] |
 | **Ciro  Capuano** | 2008–2015 | 134 | 2 | [[03-tesserati/calciatori/archivio/a-c/ciro-capuano\|Visualizza scheda →]] |
 | **Ciro Bilardi** | 1983–1984 | 24 | 2 | [[03-tesserati/calciatori/archivio/a-c/ciro-bilardi\|Visualizza scheda →]] |
@@ -268,7 +268,7 @@ Totale calciatori censiti in questa sezione: **245**.
 | **Conti** | 1991–1992 | 21 | 0 | [[03-tesserati/calciatori/archivio/a-c/angelo-conticelli\|Visualizza scheda →]] |
 | **Corrado Benedetti** | 1986–1987 | 29 | 0 | [[03-tesserati/calciatori/archivio/a-c/corrado-benedetti\|Visualizza scheda →]] |
 | **Corrado Poletto** | 1974–1976 | 72 | 1 | [[03-tesserati/calciatori/archivio/a-c/corrado-poletto\|Visualizza scheda →]] |
-| **Cosimo Chiricò** | 2023–2025 | 43 | 6 | [[03-tesserati/calciatori/archivio/a-c/cosimo-chiricò\|Visualizza scheda →]] |
+| **Cosimo Chiricò** | 2023–2025 | 43 | 6 | [[03-tesserati/calciatori/archivio/a-c/cosimo-chirico\|Visualizza scheda →]] |
 | **Cristian Bucchi** | 2002–2003 | 16 | 3 | [[03-tesserati/calciatori/archivio/a-c/cristian-bucchi\|Visualizza scheda →]] |
 | **Cristian Caccetta** | 2017–2019 | 23 | 1 | [[03-tesserati/calciatori/archivio/a-c/cristian-caccetta\|Visualizza scheda →]] |
 | **Cristian D&apos;Assaro** | 2010–2024 | 0 | 0 | [[03-tesserati/calciatori/archivio/a-c/cristian-d-assaro\|Visualizza scheda →]] |

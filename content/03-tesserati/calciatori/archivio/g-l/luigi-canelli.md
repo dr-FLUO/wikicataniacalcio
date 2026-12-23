@@ -62,13 +62,13 @@ tm_id: 600907
         <th>Anno</th>
         <td>1940</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

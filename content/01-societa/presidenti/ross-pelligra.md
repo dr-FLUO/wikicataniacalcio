@@ -1,8 +1,6 @@
 ---
-title: Ross Pelligra (Presidente Catania Football Club)
-description: Biografia e storia dirigenziale di Rosario 'Ross' Pelligra, presidente
-  del Pelligra Group e rifondatore del Catania nel 2022, artefice del riacquisto di
-  Torre del Grifo e del marchio storico.
+title: "Ross Pelligra — Presidente del Catania FC dal 2022"
+description: "Biografia di Rosario 'Ross' Pelligra, presidente del Catania Football Club e del Pelligra Group: la rifondazione 2022, il logo storico e Torre del Grifo."
 slug: 01-societa/presidenti/ross-pelligra
 entity_type: dirigente
 date_start: 2022-06-24

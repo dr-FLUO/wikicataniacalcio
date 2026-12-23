@@ -77,9 +77,9 @@ locked_by: certificazione_archivio_storico_ufficiale
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

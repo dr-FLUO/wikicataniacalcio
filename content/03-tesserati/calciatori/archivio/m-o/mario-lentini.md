@@ -45,7 +45,7 @@ locked_by: quadratura_dati_catania_verified
       </tr>
       <tr>
         <th>Anno</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Nazionalità</th>
         <td>Italia</td>
       </tr>

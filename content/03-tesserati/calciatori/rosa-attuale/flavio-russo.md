@@ -80,7 +80,7 @@ tm_id: 908788
         <th>Anno</th>
         <td>2004</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

@@ -1,8 +1,6 @@
 ---
-title: Angelo Massimino (Il Presidentissimo)
-description: Biografia e storia dirigenziale di Angelo Massimino (1927-1996), storico
-  presidente del Calcio Catania S.p.A. dal 1969 al 1996 e artefice di due promozioni
-  in Serie A.
+title: "Angelo Massimino — Presidente del Catania (1969–1996)"
+description: "Biografia di Angelo Massimino (1927–1996), storico presidente del Calcio Catania: due promozioni in Serie A, il salvataggio 1993 e lo stadio intitolato."
 slug: 01-societa/presidenti/angelo-massimino
 entity_type: dirigente
 date_start: 1969-07-01

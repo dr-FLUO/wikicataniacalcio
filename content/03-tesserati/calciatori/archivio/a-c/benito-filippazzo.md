@@ -62,13 +62,13 @@ tm_id: 494008
         <th>Anno</th>
         <td>1939</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

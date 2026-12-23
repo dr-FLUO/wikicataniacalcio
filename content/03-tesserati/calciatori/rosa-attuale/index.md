@@ -1,8 +1,6 @@
 ---
-title: Rosa Ufficiale Catania Football Club (2026–2027)
-description: Organigramma tecnico con Emilio Longo, ruoli, numeri di maglia, presenze,
-  reti, assist e minutaggio aggiornati alla 19ª giornata (fine girone d'andata, 23 dicembre
-  2026) dei calciatori del Catania FC in Serie C (Girone C).
+title: "Rosa Catania FC 2026–2027: Giocatori, Numeri e Statistiche"
+description: "Rosa ufficiale del Catania Football Club 2026–2027 (Serie C Girone C): tutti i giocatori, mister Emilio Longo, numeri di maglia, presenze, gol e assist."
 slug: 03-tesserati/calciatori/rosa-attuale
 entity_type: section_index
 status: verified
@@ -96,7 +94,7 @@ Benvenuti nella sezione ufficiale dedicata alla **Prima Squadra del Catania Foot
 | **16** | [[03-tesserati/calciatori/rosa-attuale/alessandro-quaini\|Alessandro Quaini]] | Italia | 1998 | **22** / 0 / **2** | 1.836' | Stakanovista della rosa (22 presenze su 22), 2 assist |
 | **23** | [[03-tesserati/calciatori/rosa-attuale/gabriel-lunetta\|Gabriel Lunetta]] | Italia | 1996 | **20** / **3** / **2** | 1.191' | Esterno a tutta fascia, 3 reti (Cosenza, Savoia, Foggia) e 2 assist |
 | **4** | [[03-tesserati/calciatori/archivio/a-c/andrea-vallocchia\|Andrea Vallocchia]] | Italia | 1997 | **17** / 0 / **2** | 1.252' | Mediano d'ordine e sostanza, 17 presenze e 2 assist in Serie C |
-| **18** | [[03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti\|Nicolò Cavuoti]] | Italia | 2003 | **16** / **2** / **3** | 994' | Trequartista/mezzala, 2 reti (Picerno, Giugliano) e 3 assist |
+| **18** | [[03-tesserati/calciatori/archivio/m-o/nicolo-cavuoti\|Nicolò Cavuoti]] | Italia | 2003 | **16** / **2** / **3** | 994' | Trequartista/mezzala, 2 reti (Picerno, Giugliano) e 3 assist |
 | **30** | [[03-tesserati/calciatori/rosa-attuale/andrea-corbari\|Andrea Corbari]] | Italia | 1994 | **13** / 0 / **1** | 568' | Centrocampista d'inserimento, 1 assist |
 | **8** | [[03-tesserati/calciatori/archivio/d-f/fabrizio-caligara\|Fabrizio Caligara]] | Italia | 2000 | **10** / 0 / 0 | 517' | Centrocampista mancino prelevato dal Sassuolo |
 | **28** | [[03-tesserati/calciatori/rosa-attuale/emanuele-torrasi\|Emanuele Torrasi]] | Italia | 1999 | **5** / 0 / 0 | 271' | Regista di geometria |

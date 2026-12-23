@@ -1,7 +1,6 @@
 ---
-title: Mariano Izco — Primatista Assoluto del Catania in Serie A (218 Presenze)
-description: Biografia, presenze e statistiche ufficiali di Mariano Izco, centrocampista / esterno destro del Calcio Catania
-  con 258 presenze e 7 gol registrati in maglia rossazzurra.
+title: "Mariano Izco al Catania — Record 218 Presenze in Serie A"
+description: "Statistiche e carriera di Mariano Izco al Calcio Catania: 258 presenze complessive, 7 gol e primato assoluto di 218 partite in Serie A con la maglia etnea."
 slug: 03-tesserati/calciatori/storici/mariano-izco
 entity_type: calciatore
 status: verified

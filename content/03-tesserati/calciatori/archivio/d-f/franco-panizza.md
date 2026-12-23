@@ -67,13 +67,13 @@ tm_id: 475909
         <th>Anno</th>
         <td>1949</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

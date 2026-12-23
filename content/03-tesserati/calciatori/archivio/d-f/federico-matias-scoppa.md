@@ -2,7 +2,7 @@
 title: Federico Matías Scoppa — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Federico Matías Scoppa, centrocampista del Calcio Catania con
   28 presenze registrate in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/d-f/federico-matías-scoppa
+slug: 03-tesserati/calciatori/archivio/d-f/federico-matias-scoppa
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-28'
@@ -38,6 +38,7 @@ sources:
   year: 2010
   reference: Registro generale calciatori e presenze ufficiali
 aliases:
+- "03-tesserati/calciatori/archivio/d-f/federico-matías-scoppa"
 - tesserati/calciatori/federico-matías-scoppa
 - federico-matías-scoppa
 - tesserati/federico-matías-scoppa
@@ -64,15 +65,15 @@ tm_id: 78621
       </tr>
       <tr>
         <th>Anno</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Nazionalità</th>
         <td>Italia</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

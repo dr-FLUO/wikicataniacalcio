@@ -66,13 +66,13 @@ locked_by: quadratura_riconciliazione_alias_dataset
         <th>Anno</th>
         <td>1979</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

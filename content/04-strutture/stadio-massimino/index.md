@@ -1,7 +1,6 @@
 ---
-title: Stadio Angelo Massimino (Stadio Cibali) e Centro Tecnico
-description: Dossier monografico sullo Stadio Cibali inaugurato nel 1937, intitolato
-  ad Angelo Massimino nel 2002, e sul centro sportivo di Torre del Grifo.
+title: "Polo Stadio Cibali: Murales, Settori e Dossier Impianti"
+description: "Indice dei dossier dedicati al complesso del Cibali: la monografia dello Stadio Angelo Massimino, i Cinquanta Volti del Cibali e il centro Torre del Grifo."
 slug: 04-strutture/stadio-massimino
 entity_type: thematic_dossier
 status: verified

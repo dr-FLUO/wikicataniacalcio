@@ -36,7 +36,7 @@ Totale calciatori censiti in questa sezione: **187**.
 | **Dante Mircoli** | 1975–1976 | 1 | 0 | [[03-tesserati/calciatori/archivio/m-o/dante-mircoli\|Visualizza scheda →]] |
 | **Gyula Mikossy** | 1936–1938 | 48 | 0 | [[03-tesserati/calciatori/archivio/m-o/gyula-mikossy\|Visualizza scheda →]] |
 | **Maickel Ferrier** | 1996–1997 | 15 | 0 | [[03-tesserati/calciatori/archivio/m-o/maickel-ferrier\|Visualizza scheda →]] |
-| **Maks Barišič** | 2012–2020 | 97 | 10 | [[03-tesserati/calciatori/archivio/m-o/maks-barišič\|Visualizza scheda →]] |
+| **Maks Barišič** | 2012–2020 | 97 | 10 | [[03-tesserati/calciatori/archivio/m-o/maks-barisic\|Visualizza scheda →]] |
 | **Manlio Compagno** | 1959–1960 | 24 | 4 | [[03-tesserati/calciatori/archivio/m-o/manlio-compagno\|Visualizza scheda →]] |
 | **Manuel Coppola** | 2014–2016 | 13 | 0 | [[03-tesserati/calciatori/archivio/m-o/manuel-coppola\|Visualizza scheda →]] |
 | **Manuel Marcuz** | 1992–1993 | 19 | 0 | [[03-tesserati/calciatori/archivio/m-o/manuel-marcuz\|Visualizza scheda →]] |
@@ -179,7 +179,7 @@ Totale calciatori censiti in questa sezione: **187**.
 | **Mirko Mattei** | 1987–1992 | 113 | 0 | [[03-tesserati/calciatori/archivio/m-o/mirko-mattei\|Visualizza scheda →]] |
 | **Mirko Miceli** | 2025–2026 | 16 | 0 | [[03-tesserati/calciatori/archivio/m-o/mirko-miceli\|Visualizza scheda →]] |
 | **Miro Zulich** | 1969–1970 | 6 | 0 | [[03-tesserati/calciatori/archivio/m-o/miro-zulich\|Visualizza scheda →]] |
-| **Moïse Emmanuel Mbende** | 2019–2020 | 23 | 1 | [[03-tesserati/calciatori/archivio/m-o/moïse-emmanuel-mbende\|Visualizza scheda →]] |
+| **Moïse Emmanuel Mbende** | 2019–2020 | 23 | 1 | [[03-tesserati/calciatori/archivio/m-o/moise-emmanuel-mbende\|Visualizza scheda →]] |
 | **Moses Odjer** | 2014–2016 | 13 | 0 | [[03-tesserati/calciatori/archivio/m-o/moses-odjer\|Visualizza scheda →]] |
 | **Muolaij Micham Miftah** | 2002–2003 | 1 | 0 | [[03-tesserati/calciatori/archivio/m-o/muolaij-micham-miftah\|Visualizza scheda →]] |
 | **Nana Addo Welbeck Maseko** | 2010–2024 | 78 | 0 | [[03-tesserati/calciatori/archivio/m-o/nana-addo-welbeck-maseko\|Visualizza scheda →]] |
@@ -190,7 +190,7 @@ Totale calciatori censiti in questa sezione: **187**.
 | **Nazareno Pignotti** | 2001–2002 | 6 | 0 | [[03-tesserati/calciatori/archivio/m-o/nazareno-pignotti\|Visualizza scheda →]] |
 | **Nazzareno Canuti** | 1985–1988 | 88 | 2 | [[03-tesserati/calciatori/archivio/m-o/nazzareno-canuti\|Visualizza scheda →]] |
 | **Nereo Manzardo** | 1950–1951 | 13 | 2 | [[03-tesserati/calciatori/archivio/m-o/nereo-manzardo\|Visualizza scheda →]] |
-| **Niccolò Zanellato** | 2023–2025 | 17 | 0 | [[03-tesserati/calciatori/archivio/m-o/niccolò-zanellato\|Visualizza scheda →]] |
+| **Niccolò Zanellato** | 2023–2025 | 17 | 0 | [[03-tesserati/calciatori/archivio/m-o/niccolo-zanellato\|Visualizza scheda →]] |
 | **Nicola Belmonte** | 2014–2015 | 10 | 0 | [[03-tesserati/calciatori/archivio/m-o/nicola-belmonte\|Visualizza scheda →]] |
 | **Nicola D&apos;Ottavio** | 2010–2024 | 22 | 0 | [[03-tesserati/calciatori/archivio/d-f/nicola-d-ottavio\|Visualizza scheda →]] |
 | **Nicola Dalmonte** | 2024–2025 | 9 | 0 | [[03-tesserati/calciatori/archivio/m-o/nicola-dalmonte\|Visualizza scheda →]] |
@@ -201,9 +201,9 @@ Totale calciatori censiti in questa sezione: **187**.
 | **Nicola Longhitano** | 1997–2001 | 1 | 0 | [[03-tesserati/calciatori/archivio/m-o/nicola-longhitano\|Visualizza scheda →]] |
 | **Nicola Mariniello** | 2004–2005 | 15 | 0 | [[03-tesserati/calciatori/archivio/m-o/nicola-mariniello\|Visualizza scheda →]] |
 | **Nicola Palermo** | 1987–1989 | 15 | 1 | [[03-tesserati/calciatori/archivio/m-o/nicola-palermo\|Visualizza scheda →]] |
-| **Nicolae Dică** | 2008–2009 | 6 | 1 | [[03-tesserati/calciatori/archivio/m-o/nicolae-dic\|Visualizza scheda →]] |
+| **Nicolae Dică** | 2008–2009 | 6 | 1 | [[03-tesserati/calciatori/archivio/m-o/nicolae-dica\|Visualizza scheda →]] |
 | **Nicolás Spolli** | 2009–2015 | 154 | 7 | [[03-tesserati/calciatori/archivio/m-o/nicolas-spolli\|Visualizza scheda →]] |
-| **Nicolò Cavuoti** | 2026–2027 | 8 | 2 | [[03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti\|Visualizza scheda →]] |
+| **Nicolò Cavuoti** | 2026–2027 | 8 | 2 | [[03-tesserati/calciatori/archivio/m-o/nicolo-cavuoti\|Visualizza scheda →]] |
 | **Nilo Palazzoli** | 1956–1958 | 28 | 0 | [[03-tesserati/calciatori/archivio/m-o/nilo-palazzoli\|Visualizza scheda →]] |
 | **Nino Malinverni** | 1954–1957 | 65 | 2 | [[03-tesserati/calciatori/archivio/m-o/nino-malinverni\|Visualizza scheda →]] |
 | **Norbert Gyömbér** | 2013–2016 | 29 | 1 | [[03-tesserati/calciatori/archivio/m-o/norbert-gyomber\|Visualizza scheda →]] |

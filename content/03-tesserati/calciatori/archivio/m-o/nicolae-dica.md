@@ -1,7 +1,7 @@
 ---
 title: Nicolae Dică — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Nicolae Dică, centrocampista del Calcio Catania.
-slug: 03-tesserati/calciatori/archivio/m-o/nicolae-dic
+slug: 03-tesserati/calciatori/archivio/m-o/nicolae-dica
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-28'
@@ -80,13 +80,13 @@ tm_id: 15004
         <th>Anno</th>
         <td>1980</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

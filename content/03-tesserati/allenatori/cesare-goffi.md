@@ -92,7 +92,7 @@ seasons_count: 4
         <th>Partite</th>
         <td>2</td>
         <th>Media Punti</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
     </tbody>
   </table>

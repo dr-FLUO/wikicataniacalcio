@@ -66,7 +66,7 @@ tm_id: 1133143
         <th>Anno</th>
         <td>2007</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

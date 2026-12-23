@@ -2,7 +2,7 @@
 title: Alì Lolli — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Alì Lolli, difensore del Calcio Catania con 10 presenze e 0 gol
   registrati in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/a-c/alì-lolli
+slug: 03-tesserati/calciatori/archivio/a-c/ali-lolli
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-30'
@@ -33,6 +33,7 @@ image_credits:
   year: 2010
   license_type: Pubblico Dominio (Scadenza termini d'autore)
 aliases:
+- "03-tesserati/calciatori/archivio/a-c/alì-lolli"
 - tesserati/calciatori/alì-lolli
 - alì-lolli
 - tesserati/alì-lolli
@@ -62,13 +63,13 @@ tm_id: 55805
         <th>Anno</th>
         <td>1982</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

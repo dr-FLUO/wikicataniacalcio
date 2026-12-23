@@ -81,7 +81,7 @@ seasons_count: 5
         <th>Partite</th>
         <td>159</td>
         <th>Media Punti</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
     </tbody>
   </table>

@@ -78,7 +78,7 @@ tags:
         <th>Anno</th>
         <td>1998</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

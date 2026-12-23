@@ -39,7 +39,7 @@ Totale calciatori censiti in questa sezione: **286**.
 | **Gabriele Capanni** | 2019–2020 | 9 | 0 | [[03-tesserati/calciatori/archivio/g-l/gabriele-capanni\|Visualizza scheda →]] |
 | **Gabriele Scandurra** | 2003–2004 | 5 | 0 | [[03-tesserati/calciatori/archivio/g-l/gabriele-scandurra\|Visualizza scheda →]] |
 | **Gael Genevier** | 2003–2004 | 8 | 0 | [[03-tesserati/calciatori/archivio/g-l/gael-genevier\|Visualizza scheda →]] |
-| **Gaetano Calà Campana** | 1996–1999 | 29 | 0 | [[03-tesserati/calciatori/archivio/g-l/gaetano-calà-campana\|Visualizza scheda →]] |
+| **Gaetano Calà Campana** | 1996–1999 | 29 | 0 | [[03-tesserati/calciatori/archivio/g-l/gaetano-cala-campana\|Visualizza scheda →]] |
 | **Gaetano Troja** | 1976–1977 | 14 | 1 | [[03-tesserati/calciatori/archivio/g-l/gaetano-troja\|Visualizza scheda →]] |
 | **Gaspare Cacciola** | 1990–1993 | 10 | 0 | [[03-tesserati/calciatori/archivio/g-l/gaspare-cacciola\|Visualizza scheda →]] |
 | **Gaston Sauro** | 2014–2015 | 28 | 1 | [[03-tesserati/calciatori/archivio/g-l/gaston-sauro\|Visualizza scheda →]] |
@@ -217,7 +217,7 @@ Totale calciatori censiti in questa sezione: **286**.
 | **Jamal Alioui** | 2003–2004 | 3 | 0 | [[03-tesserati/calciatori/archivio/g-l/jamal-alioui\|Visualizza scheda →]] |
 | **Jaroslav Plasil** | 2013–2014 | 28 | 1 | [[03-tesserati/calciatori/archivio/g-l/jaroslav-plasil\|Visualizza scheda →]] |
 | **Jaroslav Sedivec** | 2002–2004 | 41 | 3 | [[03-tesserati/calciatori/archivio/g-l/jaroslav-sedivec\|Visualizza scheda →]] |
-| **Jean François Gillet** | 2014–2015 | 16 | 0 | [[03-tesserati/calciatori/archivio/g-l/jean-françois-gillet\|Visualizza scheda →]] |
+| **Jean François Gillet** | 2014–2015 | 16 | 0 | [[03-tesserati/calciatori/archivio/g-l/jean-francois-gillet\|Visualizza scheda →]] |
 | **Jean Freddi Greco** | 2021–2022 | 1 | 0 | [[03-tesserati/calciatori/archivio/g-l/jean-freddi-greco\|Visualizza scheda →]] |
 | **Jean Mbida** | 1990 | 10 | 0 | [[03-tesserati/calciatori/archivio/g-l/jean-mbida\|Visualizza scheda →]] |
 | **Jeda** | 2004–2005 | 19 | 6 | [[03-tesserati/calciatori/archivio/g-l/jeda\|Visualizza scheda →]] |
@@ -236,7 +236,7 @@ Totale calciatori censiti in questa sezione: **286**.
 | **Juan Rizzo** | 1936–2023 | 114 | 5 | [[03-tesserati/calciatori/archivio/g-l/juan-rizzo\|Visualizza scheda →]] |
 | **Juan Turchi** | 1999–2000 | 17 | 2 | [[03-tesserati/calciatori/archivio/g-l/juan-turchi\|Visualizza scheda →]] |
 | **Julián Di Cosmo** | 1984 | 10 | 0 | [[03-tesserati/calciatori/archivio/g-l/julian-di-cosmo\|Visualizza scheda →]] |
-| **Júnior José Correia Ze Turbo** | 2017–2018 | 7 | 1 | [[03-tesserati/calciatori/archivio/g-l/júnior-josé-correia-ze-turbo\|Visualizza scheda →]] |
+| **Júnior José Correia Ze Turbo** | 2017–2018 | 7 | 1 | [[03-tesserati/calciatori/archivio/g-l/junior-jose-correia-ze-turbo\|Visualizza scheda →]] |
 | **Juri Toppan** | 1990 | 10 | 0 | [[03-tesserati/calciatori/archivio/g-l/juri-toppan\|Visualizza scheda →]] |
 | **Kaleb Jimenez** | 2024–2027 | 77 | 11 | [[03-tesserati/calciatori/archivio/g-l/kaleb-jimenez\|Visualizza scheda →]] |
 | **Kalifa Manneh** | 2016–2021 | 92 | 6 | [[03-tesserati/calciatori/archivio/g-l/kalifa-manneh\|Visualizza scheda →]] |
@@ -251,7 +251,7 @@ Totale calciatori censiti in questa sezione: **286**.
 | **Kurt Christensen** | 1965–1967 | 8 | 1 | [[03-tesserati/calciatori/archivio/g-l/kurt-christensen\|Visualizza scheda →]] |
 | **Leandro Colangeli** | 1956–1958 | 30 | 0 | [[03-tesserati/calciatori/archivio/g-l/leandro-colangeli\|Visualizza scheda →]] |
 | **Leite Pereira Marcelinho** | 2014–2015 | 10 | 1 | [[03-tesserati/calciatori/archivio/g-l/leite-pereira-marcelinho\|Visualizza scheda →]] |
-| **Leon  Šipoš** | 2021–2022 | 1 | 0 | [[03-tesserati/calciatori/archivio/g-l/leon-šipoš\|Visualizza scheda →]] |
+| **Leon  Šipoš** | 2021–2022 | 1 | 0 | [[03-tesserati/calciatori/archivio/g-l/leon-sipos\|Visualizza scheda →]] |
 | **Leonardo Nunzella** | 2015–2016 | 33 | 2 | [[03-tesserati/calciatori/archivio/g-l/leonardo-nunzella\|Visualizza scheda →]] |
 | **Leonardo Rossi** | 1989–1990 | 30 | 3 | [[03-tesserati/calciatori/archivio/g-l/leonardo-rossi\|Visualizza scheda →]] |
 | **Leonardo Vanzetto** | 1990–1993 | 45 | 1 | [[03-tesserati/calciatori/archivio/g-l/leonardo-vanzetto\|Visualizza scheda →]] |

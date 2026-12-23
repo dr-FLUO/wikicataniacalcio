@@ -1,7 +1,6 @@
 ---
-title: Matías Silvestre — Il Baluardo Argentino della Difesa Etnea
-description: Biografia, presenze e statistiche ufficiali di Matías Silvestre, difensore centrale / capitano del Calcio Catania
-  con 126 presenze e 7 gol registrati in maglia rossazzurra.
+title: "Matías Silvestre al Catania — Presenze, Gol e Carriera"
+description: "Biografia e statistiche di Matías Silvestre al Calcio Catania (2008–2011): 126 presenze, 7 gol e fascia di capitano nel Catania degli Argentini in Serie A."
 slug: 03-tesserati/calciatori/storici/matias-silvestre
 entity_type: calciatore
 status: verified

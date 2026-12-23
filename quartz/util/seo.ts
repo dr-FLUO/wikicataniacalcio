@@ -35,14 +35,20 @@ export function isNoIndexPage(slug?: string, fm?: Record<string, any>): boolean 
   if (fm?.noindex === true) {
     return true
   }
+  if (fm?.noindex === false) {
+    return false
+  }
   if (
     fm?.entity_type === "calciatore" &&
     fm?.current_squad !== true &&
     !slug.includes("/rosa-attuale/")
   ) {
     const apps = fm.total_appearances ?? fm.catania_appearances ?? fm.league_appearances
-    if (apps !== undefined && apps !== null && apps !== "" && Number(apps) === 0) {
-      return true
+    if (apps !== undefined && apps !== null && apps !== "") {
+      const n = Number(apps)
+      if (n === 0 || (slug.includes("/archivio/") && n < 5)) {
+        return true
+      }
     }
   }
   return false
@@ -81,9 +87,10 @@ export function buildPageJsonLd(opts: {
   socialUrl: string
   imageUrl: string
   fm?: Record<string, any>
+  publishedIso?: string
   modifiedIso?: string
 }): Record<string, any> {
-  const { slug, baseUrl, title, description, socialUrl, imageUrl, fm, modifiedIso } = opts
+  const { slug, baseUrl, title, description, socialUrl, imageUrl, fm, publishedIso, modifiedIso } = opts
   const siteRoot = `https://${baseUrl}/`
   const websiteId = `https://${baseUrl}/#website`
   const orgId = `https://${baseUrl}/#organization`
@@ -207,6 +214,7 @@ export function buildPageJsonLd(opts: {
           url: `https://${baseUrl}/static/icon.png`,
         },
       },
+      ...(publishedIso ? { datePublished: publishedIso } : {}),
       ...(modifiedIso ? { dateModified: modifiedIso } : {}),
     }
 

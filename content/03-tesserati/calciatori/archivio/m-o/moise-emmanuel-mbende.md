@@ -2,7 +2,7 @@
 title: Moïse Emmanuel Mbende — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Moïse Emmanuel Mbende, difensore del Calcio Catania con 21 presenze
   registrate in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/m-o/moïse-emmanuel-mbende
+slug: 03-tesserati/calciatori/archivio/m-o/moise-emmanuel-mbende
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-28'
@@ -43,6 +43,7 @@ image_credits:
   year: 2024
   license_type: Creative Commons CC BY-SA 4.0
 aliases:
+- "03-tesserati/calciatori/archivio/m-o/moïse-emmanuel-mbende"
 - tesserati/calciatori/moïse-emmanuel-mbende
 - moïse-emmanuel-mbende
 - tesserati/moïse-emmanuel-mbende
@@ -71,13 +72,13 @@ tm_id: 196646
         <th>Anno</th>
         <td>1996</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

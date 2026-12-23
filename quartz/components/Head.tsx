@@ -1,3 +1,5 @@
+import fs from "node:fs"
+import path from "node:path"
 import { i18n } from "../i18n"
 import { getFileExtension, joinSegments, simplifySlug } from "../util/path"
 import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/resources"
@@ -7,22 +9,58 @@ import { unescapeHTML } from "../util/escape"
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
 import { buildPageJsonLd, isNoIndexPage } from "../util/seo"
 
+function resolveOgImageUrl(baseUrl: string, fm?: Record<string, any>): string {
+  const fallback = `https://${baseUrl}/static/og-image.png`
+  const candidates = [fm?.socialImage, fm?.image, fm?.cover_image]
+  const cwd = process.cwd()
+
+  for (const raw of candidates) {
+    if (typeof raw !== "string") continue
+    const clean = raw.trim()
+    if (!clean) continue
+    if (clean.startsWith("http://") || clean.startsWith("https://")) {
+      return clean
+    }
+    const rel = clean.replace(/^\/+/, "")
+    if (fs.existsSync(path.join(cwd, "content", rel))) {
+      return `https://${baseUrl}/${rel}`
+    }
+    if (rel.startsWith("static/") && fs.existsSync(path.join(cwd, "quartz", rel))) {
+      return `https://${baseUrl}/${rel}`
+    }
+    if (!rel.includes("/") && fs.existsSync(path.join(cwd, "content", "assets", "images", rel))) {
+      return `https://${baseUrl}/assets/images/${rel}`
+    }
+  }
+
+  return fallback
+}
+
 function buildCompactTitle(slug: string | undefined, rawFrontmatterTitle: unknown, suffix: string, fallback: string): string {
   if (slug === "index") {
     return "Wiki Catania Calcio — Enciclopedia & Archivio Storico (1929–Oggi)"
   }
   let rawTitle = String(rawFrontmatterTitle ?? fallback).replace(/\s+/g, " ").trim()
-  rawTitle = rawTitle.replace(
-    / — Scheda Giocatore e Statistiche nel Calcio Catania$/i,
-    " — Statistiche Calcio Catania",
-  )
-  if (rawTitle.length + suffix.length <= 65) {
+  rawTitle = rawTitle
+    .replace(/ — Scheda Giocatore e Statistiche nel Calcio Catania$/i, " — Statistiche Catania")
+    .replace(/ — Scheda Allenatore e Statistiche nel Calcio Catania$/i, " — Allenatore Catania")
+  if (rawTitle.length + suffix.length <= 68) {
     return rawTitle + suffix
   }
-  if (rawTitle.length <= 65) {
+  if (rawTitle.length <= 70) {
     return rawTitle
   }
-  const cut = rawTitle.slice(0, 64)
+  const sepMatch = rawTitle.match(/^(.+?)(?:\s+—\s+|:\s+)/)
+  if (sepMatch) {
+    const mainPart = sepMatch[1].trim()
+    if (mainPart.length >= 18 && mainPart.length <= 68) {
+      if (mainPart.length + suffix.length <= 68) {
+        return mainPart + suffix
+      }
+      return mainPart
+    }
+  }
+  const cut = rawTitle.slice(0, 68)
   const lastSpace = cut.lastIndexOf(" ")
   return (lastSpace > 40 ? cut.slice(0, lastSpace) : cut).replace(/[\s—–-]+$/, "") + "…"
 }
@@ -30,6 +68,13 @@ function buildCompactTitle(slug: string | undefined, rawFrontmatterTitle: unknow
 function buildCompactDescription(rawDesc: string): string {
   const clean = rawDesc.replace(/\s+/g, " ").trim()
   if (clean.length <= 160) return clean
+  const slice = clean.slice(0, 160)
+  const lastPeriod = slice.lastIndexOf(". ")
+  const lastSemi = slice.lastIndexOf("; ")
+  const boundary = Math.max(lastPeriod, lastSemi)
+  if (boundary >= 105) {
+    return slice.slice(0, boundary + 1).trimEnd()
+  }
   const cut = clean.slice(0, 157)
   const lastSpace = cut.lastIndexOf(" ")
   return (lastSpace > 100 ? cut.slice(0, lastSpace) : cut).trimEnd() + "…"
@@ -69,34 +114,22 @@ export default (() => {
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
       (e) => e.name === CustomOgImagesEmitterName,
     )
-    const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
-
-    const rawPageImage =
-      (fileData.frontmatter?.socialImage as string | undefined) ??
-      (fileData.frontmatter?.cover_image as string | undefined) ??
-      (fileData.frontmatter?.image as string | undefined)
-
-    let pageOgImage = ogImageDefaultPath
-    if (rawPageImage && typeof rawPageImage === "string" && rawPageImage.trim().length > 0) {
-      const cleanImg = rawPageImage.trim()
-      if (cleanImg.startsWith("http://") || cleanImg.startsWith("https://")) {
-        pageOgImage = cleanImg
-      } else {
-        const pathPart = cleanImg.startsWith("/") ? cleanImg.slice(1) : cleanImg
-        pageOgImage = `https://${cfg.baseUrl}/${pathPart}`
-      }
-    }
+    const fmObj = fileData.frontmatter as Record<string, any> | undefined
+    const pageOgImage = resolveOgImageUrl(cfg.baseUrl ?? "wikicataniacalcio.com", fmObj)
     const ogExtRaw = getFileExtension(pageOgImage) ?? "png"
     const cleanExt = ogExtRaw.replace(/^\./, "").toLowerCase()
     const ogMimeType = `image/${cleanExt === "jpg" ? "jpeg" : cleanExt || "png"}`
 
-    const fmObj = fileData.frontmatter as Record<string, any> | undefined
     const noIndex = isNoIndexPage(fileData.slug, fmObj)
     const modifiedIso =
       fileData.dates?.modified?.toISOString() ??
       (typeof fmObj?.last_verified_date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(fmObj.last_verified_date)
         ? fmObj.last_verified_date
         : undefined)
+    const publishedIso =
+      fileData.dates?.published?.toISOString() ??
+      fileData.dates?.created?.toISOString() ??
+      modifiedIso
     const jsonLd =
       !noIndex && cfg.baseUrl
         ? buildPageJsonLd({
@@ -107,6 +140,7 @@ export default (() => {
             socialUrl,
             imageUrl: pageOgImage,
             fm: fmObj,
+            publishedIso,
             modifiedIso,
           })
         : null

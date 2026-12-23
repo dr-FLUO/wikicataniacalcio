@@ -80,7 +80,7 @@ tm_id: 167900
         <th>Anno</th>
         <td>1992</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

@@ -152,7 +152,7 @@ Totale calciatori censiti in questa sezione: **133**.
 | **Rocco Costantino** | 2023–2024 | 21 | 2 | [[03-tesserati/calciatori/archivio/p-r/rocco-costantino\|Visualizza scheda →]] |
 | **Rocco Ferrara** | 1988–1992 | 7 | 0 | [[03-tesserati/calciatori/archivio/p-r/rocco-ferrara\|Visualizza scheda →]] |
 | **Rocco Frazzetto** | 1985–1988 | 20 | 0 | [[03-tesserati/calciatori/archivio/p-r/rocco-frazzetto\|Visualizza scheda →]] |
-| **Rocco Macrì** | 1994–1995 | 15 | 0 | [[03-tesserati/calciatori/archivio/p-r/rocco-macrì\|Visualizza scheda →]] |
+| **Rocco Macrì** | 1994–1995 | 15 | 0 | [[03-tesserati/calciatori/archivio/p-r/rocco-macri\|Visualizza scheda →]] |
 | **Rocco Roberto Paris** | 1999–2000 | 27 | 0 | [[03-tesserati/calciatori/archivio/p-r/rocco-roberto-paris\|Visualizza scheda →]] |
 | **Rocco Sabato** | 2005–2009 | 56 | 2 | [[03-tesserati/calciatori/archivio/p-r/rocco-sabato\|Visualizza scheda →]] |
 | **Romano Fogli** | 1970–1974 | 128 | 5 | [[03-tesserati/calciatori/archivio/p-r/romano-fogli\|Visualizza scheda →]] |

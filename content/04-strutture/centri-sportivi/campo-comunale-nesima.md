@@ -1,7 +1,6 @@
 ---
-title: 'Campo Comunale di Nesima: La Casa Storica del Settore Giovanile del Catania'
-description: 'Dossier sul Campo Comunale di Nesima: storia dell''impianto sportivo
-  nel quartiere Nesima Superiore, le formazioni giovanili e la casa del Catania Women.'
+title: "Campo Comunale di Nesima — Storia e Giovanili Catania"
+description: "Storia e caratteristiche del Campo Comunale di Nesima a Catania: l'impianto storico del vivaio rossazzurro, delle giovanili e del Catania Women."
 slug: 04-strutture/centri-sportivi/campo-comunale-nesima
 entity_type: struttura_sportiva
 status: verified

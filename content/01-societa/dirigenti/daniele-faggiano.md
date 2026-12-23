@@ -1,6 +1,6 @@
 ---
-title: "Daniele Faggiano (Ex Direttore Sportivo Catania Football Club 2024–2025)"
-description: "Profilo e carriera dirigenziale di Daniele Faggiano, Direttore Sportivo del Catania FC nella stagione 2024-2025 per il progetto di rilancio del gruppo Pelligra."
+title: "Daniele Faggiano — Ex DS del Catania FC (2024–2025)"
+description: "Carriera e profilo di Daniele Faggiano, Direttore Sportivo del Catania Football Club nella stagione 2024–2025: mercato, risultati e percorso dirigenziale."
 slug: "01-societa/dirigenti/daniele-faggiano"
 entity_type: "dirigente"
 date_start: 2024-05-30

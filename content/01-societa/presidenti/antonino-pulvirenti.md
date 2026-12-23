@@ -1,8 +1,6 @@
 ---
-title: Antonino Pulvirenti (Presidente Calcio Catania S.p.A. 2004–2015)
-description: 'Biografia e storia dirigenziale di Antonino ''Nino'' Pulvirenti, proprietario
-  e presidente del Calcio Catania dal 2004 al 2020: gli 8 anni in Serie A, Torre del
-  Grifo e l''inchiesta Treni del Gol.'
+title: "Antonino Pulvirenti — Presidente Catania (2004–2015) e Oggi"
+description: "Biografia di Antonino 'Nino' Pulvirenti: gli 8 anni di Serie A al Catania, Torre del Grifo, l'inchiesta Treni del Gol e cosa fa oggi l'ex patron."
 slug: 01-societa/presidenti/antonino-pulvirenti
 entity_type: dirigente
 date_start: 2004-07-01
@@ -87,6 +85,12 @@ L'equilibrio del gruppo si incrinò tuttavia tra il 2012 e il 2014, sotto la pre
 | **[[02-cronistoria/stagioni/2012-2013\|2012–2013]]** | **8º posto e record storico di 56 punti in Serie A** con [[03-tesserati/allenatori/rolando-maran\|Rolando Maran]] e [[01-societa/dirigenti/sergio-gasparin\|Sergio Gasparin]]. | Miglior risultato di sempre della storia rossazzurra in un torneo di Serie A a 20 squadre. |
 | **23 giugno – 20 agosto 2015** | Inchiesta **[[01-societa/vicende-legali/treni-del-gol-2015\|I Treni del Gol]]** e confessione su 5 partite della [[02-cronistoria/stagioni/2014-2015\|Serie B 2014-2015]]. | **5 anni di inibizione e 300.000 € di ammenda** a Pulvirenti; Catania retrocesso d'ufficio in Lega Pro con penalizzazione. |
 | **23 luglio 2020** | Cessione all'asta giudiziaria del 95,4% delle azioni da *Finaria* a [[01-societa/epoche/2020-sigi-e-fallimento\|SIGI S.p.A.]]. | Conclusione definitiva dei 16 anni di proprietà Pulvirenti. |
+
+---
+
+## Cosa fa oggi e il dopo-Catania
+
+Dopo le dimissioni dalla presidenza del giugno 2015 e i cinque anni di inibizione federale inflitti nell'ambito dell'inchiesta *I Treni del Gol*, Antonino Pulvirenti si è definitivamente ritirato dalla gestione operativa del Calcio Catania. La cessione all'asta giudiziaria del 23 luglio 2020 alla [[01-societa/epoche/2020-sigi-e-fallimento|SIGI S.p.A.]] ha chiuso anche il controllo azionario detenuto tramite *Finaria S.p.A.*, segnando la sua uscita definitiva dalla scena dirigenziale calcistica mentre si sono progressivamente conclusi i procedimenti giudiziari connessi al gruppo *Finaria* / *Wind Jet*.
 
 ---
 

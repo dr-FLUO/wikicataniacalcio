@@ -1,6 +1,6 @@
 ---
-title: "Francesco 'Ciccio' Famoso (1957–2017)"
-description: "Biografia di Francesco Famoso, 'Ciccio Falange', fondatore della Falange d'Assalto nel 1979 e leader carismatico del tifo ultras rossazzurro per quasi quarant'anni."
+title: "Ciccio Famoso — Storia del Leader della Falange d'Assalto"
+description: "Biografia di Francesco 'Ciccio' Famoso (1957–2017), fondatore della Falange d'Assalto nel 1979 e figura storica della curva e del tifo ultras del Catania."
 slug: "06-tifoseria-e-cultura/biografie/ciccio-famoso"
 entity_type: "biografia_ultras"
 birth_year: 1957

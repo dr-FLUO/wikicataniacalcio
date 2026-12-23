@@ -2,7 +2,7 @@
 title: Edgar Çani — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Edgar Cani, attaccante del Calcio Catania con 19 presenze e 3
   gol registrati in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/d-f/edgar-çani
+slug: 03-tesserati/calciatori/archivio/d-f/edgar-cani
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-30'
@@ -49,6 +49,7 @@ image_credits:
   year: 2010
   license_type: Pubblico Dominio (Scadenza termini d'autore)
 aliases:
+- "03-tesserati/calciatori/archivio/d-f/edgar-çani"
 - 03-tesserati/calciatori/archivio/d-f/edgar-ani
 - 03-tesserati/calciatori/edgar-ani
 - calciatori/edgar-ani
@@ -89,9 +90,9 @@ tm_id: 61863
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

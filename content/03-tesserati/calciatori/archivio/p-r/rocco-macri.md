@@ -2,7 +2,7 @@
 title: Rocco Macrì — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Rocco Macrì, centrocampista del Calcio Catania con 1 presenze
   registrate in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/p-r/rocco-macrì
+slug: 03-tesserati/calciatori/archivio/p-r/rocco-macri
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-28'
@@ -34,6 +34,7 @@ image_credits:
   license_type: Creative Commons CC BY-SA 4.0
 - tesserati/calciatori/rocco-macrì
 aliases:
+- "03-tesserati/calciatori/archivio/p-r/rocco-macrì"
 - rocco-macrì
 - tesserati/rocco-macrì
 - calciatori/rocco-macrì
@@ -60,15 +61,15 @@ tm_id: 549845
       </tr>
       <tr>
         <th>Anno</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Nazionalità</th>
         <td>Italia</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

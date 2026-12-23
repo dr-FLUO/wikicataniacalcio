@@ -2,7 +2,7 @@
 title: Christian Nanè — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Christian Nanè, difensore del Calcio Catania con 4 presenze e
   0 gol registrati in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/a-c/christian-nanè
+slug: 03-tesserati/calciatori/archivio/a-c/christian-nane
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-30'
@@ -26,6 +26,7 @@ sources:
   year: 2010
   reference: Registro generale calciatori e presenze ufficiali
 aliases:
+- "03-tesserati/calciatori/archivio/a-c/christian-nanè"
 - tesserati/calciatori/christian-nanè
 - christian-nanè
 - tesserati/christian-nanè
@@ -57,13 +58,13 @@ tm_id: 675617
         <th>Anno</th>
         <td>1980</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

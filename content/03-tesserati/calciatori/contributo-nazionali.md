@@ -56,15 +56,15 @@ aliases:
       </tr>
       <tr>
         <th>Anno</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Nazionalità</th>
         <td>Italia</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>
@@ -72,7 +72,7 @@ aliases:
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Goal / Assist</th>
         <td>ND / ND</td>
       </tr>
@@ -137,8 +137,8 @@ Un traguardo unico nella storia del club spetta al trequartista serbo **Filip Ja
 | **Jaroslav Plašil** | 🇨🇿 Rep. Ceca | Centrocampista | [[02-cronistoria/stagioni/2013-2014\|2013–2014]] | Titolare della Repubblica Ceca nelle qualificazioni mondiali UEFA |
 | **Panagiōtīs Tachtsidīs** | 🇬🇷 Grecia | Centrocampista | 2013–2014 | **Mondiale Brasile 2014** (convocato nella Grecia agli ottavi) |
 | **[[03-tesserati/calciatori/archivio/m-o/norbert-gyomber\|Norbert Gyömbér]]** | 🇸🇰 Slovacchia | Difensore | 2013–2015 | Convocato nella Slovacchia maggiore ed Europeo Under-21 |
-| **[[03-tesserati/calciatori/archivio/m-o/nicolae-dic\|Nicolae Dică]]** | 🇷🇴 Romania | Trequartista | 2008–2009 | Titolare della Romania nelle gare di qualificazione mondiale |
-| **[[03-tesserati/calciatori/archivio/d-f/edgar-çani\|Edgar Çani]]** | 🇦🇱 Albania | Attaccante | 2013–2015 | Convocato nell'Albania di Gianni De Biasi |
+| **[[03-tesserati/calciatori/archivio/m-o/nicolae-dica\|Nicolae Dică]]** | 🇷🇴 Romania | Trequartista | 2008–2009 | Titolare della Romania nelle gare di qualificazione mondiale |
+| **[[03-tesserati/calciatori/archivio/d-f/edgar-cani\|Edgar Çani]]** | 🇦🇱 Albania | Attaccante | 2013–2015 | Convocato nell'Albania di Gianni De Biasi |
 | **[[03-tesserati/calciatori/archivio/g-l/il-o-naumoski\|Ilčo Naumoski]]** | 🇲🇰 Macedonia del Nord | Attaccante | 2004–2005 | Presenze e gol con la Nazionale macedone |
 | **[[03-tesserati/calciatori/archivio/g-l/jamal-alioui\|Jamal Alioui]]** | 🇲🇦 Marocco | Difensore | 2004–2005 | **Olimpiadi Atene 2004** e Coppa d'Africa con il Marocco |
 | **[[03-tesserati/calciatori/archivio/g-l/jehad-muntasser\|Jehad Muntasser]]** | 🇱🇾 Libia | Centrocampista | [[02-cronistoria/stagioni/2001-2002\|2001–2002]] | Titolare della Nazionale libica nelle qualificazioni CAF |

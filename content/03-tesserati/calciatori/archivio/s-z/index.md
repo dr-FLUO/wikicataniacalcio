@@ -91,7 +91,7 @@ Totale calciatori censiti in questa sezione: **121**.
 | **Simone Pieraccini** | 2025–2026 | 29 | 1 | [[03-tesserati/calciatori/archivio/s-z/simone-pieraccini\|Visualizza scheda →]] |
 | **Simone Russini** | 2021–2022 | 1 | 0 | [[03-tesserati/calciatori/archivio/s-z/simone-russini\|Visualizza scheda →]] |
 | **Simone Sales** | 2020–2021 | 11 | 0 | [[03-tesserati/calciatori/archivio/s-z/simone-sales\|Visualizza scheda →]] |
-| **Slaviša Dugić** | 1985 | 10 | 0 | [[03-tesserati/calciatori/archivio/s-z/slavi-a-dugi\|Visualizza scheda →]] |
+| **Slaviša Dugić** | 1985 | 10 | 0 | [[03-tesserati/calciatori/archivio/s-z/slavisa-dugic\|Visualizza scheda →]] |
 | **Souleymane  Doukara** | 2012–2014 | 15 | 0 | [[03-tesserati/calciatori/archivio/s-z/souleymane-doukara\|Visualizza scheda →]] |
 | **Stefan Djordjevic** | 2016–2018 | 44 | 1 | [[03-tesserati/calciatori/archivio/s-z/stefan-djordjevic\|Visualizza scheda →]] |
 | **Stefano Codraro** | 1974–1975 | 18 | 0 | [[03-tesserati/calciatori/archivio/s-z/stefano-codraro\|Visualizza scheda →]] |

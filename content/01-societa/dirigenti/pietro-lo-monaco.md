@@ -1,8 +1,6 @@
 ---
-title: Pietro Lo Monaco (Amministratore Delegato Calcio Catania S.p.A.)
-description: Biografia e storia dirigenziale di Pietro Lo Monaco, amministratore delegato
-  del Calcio Catania (2004-2012 e 2016-2019), artefice del Catania degli Argentini
-  e del ciclo in Serie A.
+title: "Pietro Lo Monaco — AD del Catania (2004–2012, 2016–2019)"
+description: "Carriera e bilancio di Pietro Lo Monaco al Calcio Catania: gli anni in Serie A, il Catania degli Argentini, il ritorno in Serie C e il dopo-Catania."
 slug: 01-societa/dirigenti/pietro-lo-monaco
 entity_type: dirigente
 date_start: 2004-07-01

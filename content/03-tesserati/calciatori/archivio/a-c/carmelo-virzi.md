@@ -2,7 +2,7 @@
 title: Carmelo Virzì — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Carmelo Virzì, centrocampista
   del Calcio Catania con 18 presenze registrate in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/a-c/carmelo-virzì
+slug: 03-tesserati/calciatori/archivio/a-c/carmelo-virzi
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-28'
@@ -27,6 +27,7 @@ sources:
   year: 2010
   reference: Registro generale calciatori e presenze ufficiali
 aliases:
+- "03-tesserati/calciatori/archivio/a-c/carmelo-virzì"
 - tesserati/calciatori/carmelo-virzì
 - carmelo-virzì
 - tesserati/carmelo-virzì
@@ -52,15 +53,15 @@ locked_by: certificazione_archivio_storico_ufficiale
       </tr>
       <tr>
         <th>Anno</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Nazionalità</th>
         <td>Italia</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

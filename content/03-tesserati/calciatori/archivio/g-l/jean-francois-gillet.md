@@ -2,7 +2,7 @@
 title: Jean François Gillet — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Jean-François Gillet, portiere del Calcio Catania con 16 presenze
   e 0 gol registrati in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/g-l/jean-françois-gillet
+slug: 03-tesserati/calciatori/archivio/g-l/jean-francois-gillet
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-30'
@@ -49,6 +49,7 @@ image_credits:
   year: 2024
   license_type: Creative Commons CC BY-SA 4.0
 aliases:
+- "03-tesserati/calciatori/archivio/g-l/jean-françois-gillet"
 - 03-tesserati/calciatori/archivio/g-l/jean-fran-ois-gillet
 - 03-tesserati/calciatori/jean-fran-ois-gillet
 - calciatori/jean-fran-ois-gillet
@@ -91,9 +92,9 @@ tm_id: 22149
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

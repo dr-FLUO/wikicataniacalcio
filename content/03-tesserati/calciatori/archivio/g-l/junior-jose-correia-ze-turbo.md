@@ -2,7 +2,7 @@
 title: Júnior José Correia Ze Turbo — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Júnior José Correia Ze Turbo, attaccante del Calcio Catania con
   5 presenze registrate in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/g-l/júnior-josé-correia-ze-turbo
+slug: 03-tesserati/calciatori/archivio/g-l/junior-jose-correia-ze-turbo
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-28'
@@ -38,6 +38,7 @@ sources:
   year: 2010
   reference: Registro generale calciatori e presenze ufficiali
 aliases:
+- "03-tesserati/calciatori/archivio/g-l/júnior-josé-correia-ze-turbo"
 - tesserati/calciatori/júnior-josé-correia-ze-turbo
 - júnior-josé-correia-ze-turbo
 - tesserati/júnior-josé-correia-ze-turbo
@@ -66,13 +67,13 @@ tm_id: 340538
         <th>Anno</th>
         <td>1997</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

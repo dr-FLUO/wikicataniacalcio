@@ -80,7 +80,7 @@ tm_id: 265967
         <th>Anno</th>
         <td>1996</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

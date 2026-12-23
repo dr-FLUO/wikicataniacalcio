@@ -2,7 +2,7 @@
 title: Gaetano Calà Campana — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Gaetano Calà Campana, centrocampista del Calcio Catania con 29
   presenze e 0 gol registrati in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/g-l/gaetano-calà-campana
+slug: 03-tesserati/calciatori/archivio/g-l/gaetano-cala-campana
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-30'
@@ -33,6 +33,7 @@ image_credits:
   year: 2024
   license_type: Creative Commons CC BY-SA 4.0
 aliases:
+- "03-tesserati/calciatori/archivio/g-l/gaetano-calà-campana"
 - tesserati/calciatori/gaetano-calà-campana
 - gaetano-calà-campana
 - tesserati/gaetano-calà-campana
@@ -62,13 +63,13 @@ tm_id: 309678
         <th>Anno</th>
         <td>1979</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

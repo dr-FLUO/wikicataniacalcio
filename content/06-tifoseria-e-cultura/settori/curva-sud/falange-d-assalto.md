@@ -1,8 +1,6 @@
 ---
-title: Falange d'Assalto Rossazzurra (1979)
-description: 'Storia della Falange d''Assalto Rossazzurra, gruppo fondatore del movimento
-  ultras a Catania nato nel 1979 nel rione Castello Ursino da Francesco ''Ciccio''
-  Famoso: dai 36 anni in Curva Nord al trasferimento in Curva Sud nel 2015.'
+title: "Falange d'Assalto Catania (1979) — Storia del Gruppo Ultras"
+description: "Storia della Falange d'Assalto Rossazzurra: nascita nel 1979 con Ciccio Famoso, 36 anni in Curva Nord e passaggio in Curva Sud del Massimino nel 2015."
 slug: 06-tifoseria-e-cultura/settori/curva-sud/falange-d-assalto
 entity_type: gruppo_ultras
 foundation_year: 1979

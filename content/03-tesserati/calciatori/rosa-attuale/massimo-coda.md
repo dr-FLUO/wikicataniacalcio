@@ -80,7 +80,7 @@ tm_id: 33763
         <th>Anno</th>
         <td>1988</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

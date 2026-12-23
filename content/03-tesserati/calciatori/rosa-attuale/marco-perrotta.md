@@ -75,7 +75,7 @@ tm_id: 171696
         <th>Anno</th>
         <td>1994</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

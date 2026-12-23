@@ -1,7 +1,6 @@
 ---
-title: 'Giuseppe Pancaro — «Pippo»: Il Rilancio nel Fango della Lega Pro (2015-2016)'
-description: 'Biografia e carriera di Giuseppe Pancaro sulla panchina del Catania
-  nel periodo 2015-2016: statistiche, contesto storico e bilancio tecnico.'
+title: "Giuseppe Pancaro al Catania — Bilancio e Carriera (2015–16)"
+description: "Storia e statistiche di Giuseppe 'Pippo' Pancaro allenatore del Catania in Lega Pro 2015–2016: media punti, risultati e corsa salvezza dopo la penalità."
 slug: 03-tesserati/allenatori/giuseppe-pancaro
 entity_type: allenatore
 status: verified

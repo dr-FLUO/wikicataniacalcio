@@ -1,7 +1,6 @@
 ---
-title: Stadio Angelo Massimino (Stadio Cibali)
-description: Storia architettonica e sportiva dello Stadio Cibali / Angelo Massimino
-  di Catania, progettato da Raffaele Leone e inaugurato il 28 novembre 1937.
+title: "Stadio Angelo Massimino (Cibali): Storia, Capienza e Settori"
+description: "Monografia dello Stadio Angelo Massimino (ex Cibali) di Catania: inaugurazione 1937, capienza attuale (20.881 posti), settori, restyling 2022–24 e record."
 slug: 04-strutture/stadio-massimino/angelo-massimino
 entity_type: impianto_sportivo
 foundation_year: 1937

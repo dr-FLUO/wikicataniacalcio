@@ -1,7 +1,6 @@
 ---
-title: Gonzalo Bergessio — «El Lavandina», Primatista di Reti del Catania in Serie A (35)
-description: Biografia, presenze e statistiche ufficiali di Gonzalo Bergessio, attaccante (centravanti) del Calcio Catania
-  con 113 presenze e 37 gol registrati in maglia rossazzurra.
+title: "Gonzalo Bergessio al Catania: Gol, Presenze e Record A"
+description: "Statistiche e biografia di Gonzalo Bergessio ('El Lavandina') al Calcio Catania: 113 presenze, 37 gol e record assoluto di 35 reti in Serie A (2011–2014)."
 slug: 03-tesserati/calciatori/storici/gonzalo-bergessio
 entity_type: calciatore
 status: verified

@@ -2,7 +2,7 @@
 title: Nicolò Cavuoti — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Nicolò Cavuoti, centrocampista del Calcio Catania con 16 presenze
   e 2 gol registrati in maglia rossazzurra.
-slug: 03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti
+slug: 03-tesserati/calciatori/archivio/m-o/nicolo-cavuoti
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-12-23'
@@ -44,6 +44,7 @@ image_credits:
   year: 2024
   license_type: Creative Commons CC BY-SA 4.0
 aliases:
+- "03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti"
 - tesserati/calciatori/nicolò-cavuoti
 - nicolò-cavuoti
 - tesserati/nicolò-cavuoti
@@ -72,13 +73,13 @@ tm_id: 701842
         <th>Anno</th>
         <td>2003</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

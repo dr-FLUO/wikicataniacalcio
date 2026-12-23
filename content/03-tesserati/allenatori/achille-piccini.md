@@ -83,7 +83,7 @@ locked_by: 'quadratura_storico_allenatori_dataset'
         <th>Partite</th>
         <td>0</td>
         <th>Media Punti</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
     </tbody>
   </table>

@@ -1,6 +1,6 @@
 ---
-title: Catania-Inter 3-1 (12 marzo 2010) — La Notte del Triplete e del Cucchiaio
-description: Tabellino, cronaca e reperti storici di Catania-Inter 3-1 del 12 marzo 2010 (28ª giornata di Serie A 2009-2010), la celebre rimonta contro l'Inter di Mourinho con il gol di Maxi López, il cucchiaio di Mascara a Júlio César e il sigillo di Martínez.
+title: "Catania-Inter 3-1 (12 marzo 2010): Tabellino e Formazioni"
+description: "Tabellino ufficiale, formazioni, marcatori e cronaca di Catania-Inter 3-1 del 12 marzo 2010 (Serie A): Maxi López, il cucchiaio di Mascara e Martínez."
 slug: 02-cronistoria/partite-storiche/2009-2010/catania-inter-3-1
 entity_type: tabellino_gara
 match_date: 2010-03-12

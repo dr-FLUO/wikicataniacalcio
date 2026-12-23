@@ -1,7 +1,6 @@
 ---
-title: 'Domenico Toscano — «Il Cannibale»: Stratega Plurivincente di Serie C (2024-2026)'
-description: 'Biografia e carriera di Domenico Toscano sulla panchina del Catania
-  nel periodo 2024-2026: statistiche, contesto storico e bilancio tecnico.'
+title: "Domenico Toscano — Allenatore Catania (2024–2026)"
+description: "Carriera e bilancio di Domenico Toscano sulla panchina del Catania FC (2024–2026): partite, vittorie, media punti e percorso nel Girone C di Serie C."
 slug: 03-tesserati/allenatori/domenico-toscano
 entity_type: allenatore
 status: verified

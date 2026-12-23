@@ -1,7 +1,7 @@
 ---
 title: Slaviša Dugić — Scheda Giocatore e Statistiche nel Calcio Catania
 description: Biografia, presenze e statistiche ufficiali di Slaviša Dugić, attaccante del Calcio Catania.
-slug: 03-tesserati/calciatori/archivio/s-z/slavi-a-dugi
+slug: 03-tesserati/calciatori/archivio/s-z/slavisa-dugic
 entity_type: calciatore
 status: verified
 last_verified_date: '2026-10-28'
@@ -41,6 +41,7 @@ sources:
   year: 2010
   reference: Registro generale calciatori e presenze ufficiali
 aliases:
+- "03-tesserati/calciatori/archivio/s-z/slavi-a-dugi"
 - tesserati/calciatori/slavi-a-dugi
 - slavi-a-dugi
 - tesserati/slavi-a-dugi
@@ -71,9 +72,9 @@ tm_id: 19043
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

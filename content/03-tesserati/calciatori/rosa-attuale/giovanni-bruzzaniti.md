@@ -80,7 +80,7 @@ tm_id: 420460
         <th>Anno</th>
         <td>2000</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

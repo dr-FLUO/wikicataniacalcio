@@ -80,7 +80,7 @@ tm_id: 315870
         <th>Anno</th>
         <td>1999</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

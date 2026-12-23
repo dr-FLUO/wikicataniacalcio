@@ -1,8 +1,6 @@
 ---
-title: Albo d'Oro dei Presidenti del Calcio Catania (1929-2027)
-description: 'Cronologia, biografie e mandati presidenziali di tutti i massimi dirigenti
-  che hanno guidato il Calcio Catania dalla fondazione ad oggi: da Santi Quasimodo
-  ad Angelo Massimino, fino a Ross Pelligra.'
+title: "Presidente Catania Calcio: Ross Pelligra e Albo d'Oro"
+description: "Chi è oggi il presidente del Catania Calcio? Ross Pelligra dal 2022. Scopri la cronologia completa di tutti i presidenti rossazzurri dal 1929 al 2027."
 slug: 01-societa/presidenti
 entity_type: section_index
 status: verified
@@ -43,6 +41,9 @@ aliases:
 *Ritratto del Cavalier Angelo Massimino, storico presidente del Calcio Catania — Licenza: Pubblico Dominio (Scadenza termini d'autore) — Crediti: Archivio Storico Calcio Catania*
 
 La storia del Calcio Catania è indissolubilmente legata alle figure dei suoi presidenti: mecenati appassionati, nobili pionieri, costruttori indomiti e imprenditori internazionali che hanno attraversato quasi un secolo di sfide sportive, promozioni memorabili e rinascite giudiziarie.
+
+> [!info] Chi è il presidente attuale del Catania Calcio?
+> Dal **giugno 2022** il presidente del **Catania Football Club** (matricola FIGC 955013) è l'imprenditore italo-australiano **[[01-societa/presidenti/ross-pelligra|Rosario "Ross" Pelligra]]**, a capo del *Pelligra Group*.
 
 ## Cronologia dei Mandati Presidenziali
 

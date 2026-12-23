@@ -85,7 +85,7 @@ tm_id: 704744
         <th>Anno</th>
         <td>2003</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

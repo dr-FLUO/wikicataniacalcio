@@ -1,8 +1,6 @@
 ---
-title: Simbologia, Colori Sociali e Stemmi Ufficiali del Calcio Catania (1929-2026)
-description: 'Trattato enciclopedico sull''araldica del Calcio Catania: la genesi
-  cromatica rossazzurra, il mito del Liotru lavico, l''evoluzione degli scudetti societari
-  e il riscatto della Matricola 11700.'
+title: "Colori Sociali, Stemma e Loghi del Catania (1929–2026)"
+description: "Storia dei colori rossazzurri, del simbolo dell'Elefante (u Liotru) e dell'evoluzione di tutti gli stemmi e loghi ufficiali del Calcio Catania dal 1929."
 slug: 05-identita-e-simboli/araldica-e-scudetti/simbologia-colori-scudetti
 entity_type: araldica_societaria
 status: verified

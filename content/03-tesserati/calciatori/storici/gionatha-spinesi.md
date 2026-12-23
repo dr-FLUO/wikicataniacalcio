@@ -1,7 +1,6 @@
 ---
-title: Gionatha Spinesi — «Il Gabbiano» della Promozione in Serie A (49 Reti)
-description: Biografia, presenze e statistiche ufficiali di Gionatha Spinesi, attaccante (centravanti) del Calcio Catania
-  con 117 presenze e 49 gol registrati in maglia rossazzurra.
+title: "Gionatha Spinesi al Catania — 49 Gol, Presenze e Carriera"
+description: "Statistiche e storia di Gionatha Spinesi ('Il Gabbiano') al Catania: 117 presenze, 49 reti, promozione in Serie A 2005–06 e salvezze in massima serie."
 slug: 03-tesserati/calciatori/storici/gionatha-spinesi
 entity_type: calciatore
 status: verified

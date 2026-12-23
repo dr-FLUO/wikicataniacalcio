@@ -1,7 +1,6 @@
 ---
-title: Lorenzo Stovini — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Lorenzo Stovini, difensore del Calcio Catania con 110 presenze
-  e 3 gol registrati in maglia rossazzurra.
+title: "Lorenzo Stovini al Catania — Presenze, Gol e Statistiche"
+description: "Biografia e numeri di Lorenzo Stovini al Calcio Catania (2006–2009): 110 presenze ufficiali e 3 gol da leader difensivo in Serie A con i rossazzurri."
 slug: 03-tesserati/calciatori/storici/lorenzo-stovini
 entity_type: calciatore
 status: verified
@@ -84,9 +83,9 @@ tm_id: 6446
       </tr>
       <tr>
         <th>Altezza</th>
-        <td>ND</td>
+        <td>-</td>
         <th>Piede</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Al Catania</th>

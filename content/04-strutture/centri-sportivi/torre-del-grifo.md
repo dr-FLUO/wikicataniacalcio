@@ -1,7 +1,6 @@
 ---
-title: Centro Sportivo Torre del Grifo Village (Mascalucia)
-description: Storia, architettura, fallimento del 2021 e riacquisto all'asta del 2025-2026
-  del centro sportivo polifunzionale Torre del Grifo Village a Mascalucia.
+title: "Torre del Grifo Village — Storia e Riacquisto Catania FC"
+description: "Storia del centro sportivo Torre del Grifo Village a Mascalucia: inaugurazione 2011, strutture, fallimento 2021 e riacquisto del Catania FC nel 2025–2026."
 slug: 04-strutture/centri-sportivi/torre-del-grifo
 entity_type: impianto_sportivo
 foundation_year: 2011

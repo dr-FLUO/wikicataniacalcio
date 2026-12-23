@@ -1,6 +1,6 @@
 ---
-title: Palermo-Catania 0-4 (1º marzo 2009) — Il Derby del Secolo al Barbera
-description: Tabellino, cronaca tattica e reperti del memorabile Palermo-Catania 0-4 del 1º marzo 2009 (26ª giornata di Serie A 2008-2009), con il leggendario gol al volo da 50 metri di Giuseppe Mascara e le reti di Ledesma, Morimoto e Paolucci.
+title: "Palermo-Catania 0-4 (1º marzo 2009): Tabellino e Formazioni"
+description: "Tabellino, formazioni e cronaca di Palermo-Catania 0-4 del 1º marzo 2009 al Barbera: Ledesma, Morimoto, il gol da 50 metri di Mascara e Paolucci."
 slug: 02-cronistoria/partite-storiche/2008-2009/palermo-catania-0-4
 entity_type: tabellino_gara
 match_date: 2009-03-01

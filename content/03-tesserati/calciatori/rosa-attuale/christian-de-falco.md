@@ -71,7 +71,7 @@ locked_by: quadratura_riconciliazione_alias_dataset
         <th>Anno</th>
         <td>2006</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

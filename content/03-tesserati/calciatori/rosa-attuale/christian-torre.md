@@ -71,7 +71,7 @@ tm_id: 1235978
         <th>Anno</th>
         <td>2007</td>
         <th>Nazionalità</th>
-        <td>ND</td>
+        <td>-</td>
       </tr>
       <tr>
         <th>Altezza</th>

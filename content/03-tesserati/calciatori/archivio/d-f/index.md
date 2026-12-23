@@ -83,7 +83,7 @@ Totale calciatori censiti in questa sezione: **199**.
 | **Dragan Lovric** | 2014–2019 | 9 | 0 | [[03-tesserati/calciatori/archivio/d-f/dragan-lovric\|Visualizza scheda →]] |
 | **Eddy Baggio** | 2001–2005 | 47 | 20 | [[03-tesserati/calciatori/archivio/d-f/eddy-baggio\|Visualizza scheda →]] |
 | **Eddy Cabianca** | 2026–2027 | 5 | 1 | [[03-tesserati/calciatori/archivio/d-f/eddy-cabianca\|Visualizza scheda →]] |
-| **Edgar Çani** | 2012–2015 | 19 | 3 | [[03-tesserati/calciatori/archivio/d-f/edgar-çani\|Visualizza scheda →]] |
+| **Edgar Çani** | 2012–2015 | 19 | 3 | [[03-tesserati/calciatori/archivio/d-f/edgar-cani\|Visualizza scheda →]] |
 | **Edgaras Dubickas** | 2023–2024 | 17 | 1 | [[03-tesserati/calciatori/archivio/d-f/edgaras-dubickas\|Visualizza scheda →]] |
 | **Edoardo Blondett** | 2017–2019 | 22 | 0 | [[03-tesserati/calciatori/archivio/d-f/edoardo-blondett\|Visualizza scheda →]] |
 | **Eduardo Ricagni** | 1958–1959 | 29 | 2 | [[03-tesserati/calciatori/archivio/d-f/eduardo-ricagni\|Visualizza scheda →]] |
@@ -170,7 +170,7 @@ Totale calciatori censiti in questa sezione: **199**.
 | **Federico Caputi** | 1981–1982 | 20 | 0 | [[03-tesserati/calciatori/archivio/d-f/federico-caputi\|Visualizza scheda →]] |
 | **Federico D&apos;emilio** | 2010–2024 | 2 | 0 | [[03-tesserati/calciatori/archivio/d-f/federico-d-emilio\|Visualizza scheda →]] |
 | **Federico Freire** | 2013–2014 | 1 | 0 | [[03-tesserati/calciatori/archivio/d-f/federico-freire\|Visualizza scheda →]] |
-| **Federico Matías Scoppa** | 2015–2016 | 31 | 0 | [[03-tesserati/calciatori/archivio/d-f/federico-matías-scoppa\|Visualizza scheda →]] |
+| **Federico Matías Scoppa** | 2015–2016 | 31 | 0 | [[03-tesserati/calciatori/archivio/d-f/federico-matias-scoppa\|Visualizza scheda →]] |
 | **Federico Moretti** | 2009–2014 | 6 | 1 | [[03-tesserati/calciatori/archivio/d-f/federico-moretti\|Visualizza scheda →]] |
 | **Federico Righi** | 1977–1978 | 25 | 0 | [[03-tesserati/calciatori/archivio/d-f/federico-righi\|Visualizza scheda →]] |
 | **Felipe Seymour** | 2011–2012 | 13 | 1 | [[03-tesserati/calciatori/archivio/d-f/felipe-seymour\|Visualizza scheda →]] |
