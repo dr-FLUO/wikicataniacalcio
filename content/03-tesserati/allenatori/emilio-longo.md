@@ -1,12 +1,12 @@
 ---
 title: Emilio Longo — Allenatore del Catania FC (2026–2027)
 description: Biografia, carriera e conduzione tecnica di Emilio Longo sulla panchina
-  del Catania Football Club nella stagione 2026-2027 in Serie C (19 panchine ufficiali,
-  5º posto in classifica dopo 16 giornate).
+  del Catania Football Club nella stagione 2026-2027 in Serie C (22 panchine ufficiali,
+  5º posto in classifica dopo 19 giornate).
 slug: 03-tesserati/allenatori/emilio-longo
 entity_type: allenatore
 status: verified
-last_verified_date: '2026-12-02'
+last_verified_date: '2026-12-23'
 role: Allenatore
 birth_date: '1973-05-18'
 birth_place: Salerno, Italia
@@ -34,7 +34,7 @@ sources:
   publisher: Transfermarkt GmbH & Co. KG
   year: 2026
   url: https://www.transfermarkt.it/catania-fc/startseite/verein/1627
-  reference: Bilancio aggiornato al 2 dicembre 2026 (19 gare ufficiali)
+  reference: Bilancio aggiornato al 23 dicembre 2026 (22 gare ufficiali)
 - author: Wikipedia Italia
   title: Catania Football Club 2026-2027 e Scheda Tecnica Emilio Longo
   publisher: Wikimedia Foundation
@@ -53,10 +53,10 @@ aliases:
 - emilio-longo
 - tesserati/emilio-longo
 
-total_matches: 19
+total_matches: 22
 
 locked: true
-locked_date: '2026-12-02'
+locked_date: '2026-12-23'
 locked_by: 'quadratura_storico_allenatori_dataset'
 ---
 
@@ -85,9 +85,9 @@ locked_by: 'quadratura_storico_allenatori_dataset'
       </tr>
       <tr class="nfc-stats-row">
         <th>Partite</th>
-        <td>19</td>
+        <td>22</td>
         <th>Media Punti</th>
-        <td>1,42 (1,50 in C)</td>
+        <td>1,45 (1,53 in C)</td>
       </tr>
     </tbody>
   </table>
@@ -107,8 +107,8 @@ Tecnico pragmatico, profondo conoscitore delle dinamiche tattiche del girone mer
 
 ## 2. La Stagione 2026-2027 al Cibali
 
-Sulla panchina rossazzurra, dopo un avvio con il 4-3-3 e il 4-2-3-1 e una parentesi col 3-4-3, Longo ha adottato stabilmente il **3-4-2-1** dall'8ª alla 16ª giornata, valorizzando il peso offensivo di [[03-tesserati/calciatori/rosa-attuale/massimo-coda|Massimo Coda]], [[03-tesserati/calciatori/rosa-attuale/emanuele-cicerelli|Emanuele Cicerelli]] e [[03-tesserati/calciatori/archivio/p-r/roberto-insigne|Roberto Insigne]], oltre ai giovani [[03-tesserati/calciatori/rosa-attuale/flavio-russo|Flavio Russo]], [[03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti|Nicolò Cavuoti]] e [[03-tesserati/calciatori/rosa-attuale/giovanni-bruzzaniti|Giovanni Bruzzaniti]]:
-* Nelle prime **16 giornate di campionato** (aggiornamento al 2 dicembre 2026) ha condotto il Catania al **5º posto in classifica** con **24 punti** (7 vittorie, 3 pareggi, 6 sconfitte; 27 gol fatti e 15 subiti), spiccando per le vittorie esterne a Picerno (2-4), Caserta (1-2) e Altamura (0-3) e per i successi interni contro Cosenza (4-0), Crotone (2-1), Giugliano (6-0) e Sorrento (2-0), oltre allo 0-0 interno col Bari davanti a 17.475 spettatori alla 15ª giornata e al pareggio per 1-1 a Casarano firmato da Coda alla 16ª.
+Sulla panchina rossazzurra, dopo un avvio con il 4-3-3 e il 4-2-3-1 e una parentesi col 3-4-3, Longo ha adottato il **3-4-2-1** dall'8ª alla 17ª giornata per poi tornare al **4-3-3** dalla 18ª (3-3 sul campo del Savoia e 2-0 interno al Foggia), valorizzando il peso offensivo di [[03-tesserati/calciatori/rosa-attuale/massimo-coda|Massimo Coda]], [[03-tesserati/calciatori/rosa-attuale/emanuele-cicerelli|Emanuele Cicerelli]] e [[03-tesserati/calciatori/archivio/p-r/roberto-insigne|Roberto Insigne]], oltre ai giovani [[03-tesserati/calciatori/rosa-attuale/flavio-russo|Flavio Russo]], [[03-tesserati/calciatori/archivio/m-o/nicolò-cavuoti|Nicolò Cavuoti]] e [[03-tesserati/calciatori/rosa-attuale/giovanni-bruzzaniti|Giovanni Bruzzaniti]]:
+* Al termine del girone d'andata (**19 giornate di campionato**, aggiornamento al 23 dicembre 2026) ha condotto il Catania al **5º posto in classifica** con **29 punti** (8 vittorie, 5 pareggi, 6 sconfitte; 32 gol fatti e 18 subiti), chiudendo con lo 0-0 interno col Bari davanti a 17.475 spettatori alla 15ª, i pareggi con Casarano (1-1), Cavese (0-0) e Savoia (3-3) e la vittoria interna sul Foggia (2-0) alla 19ª.
 * In Coppa Italia Frecciarossa ha superato il turno preliminare espugnando Vicenza ai calci di rigore (1-1, 4-5 d.c.r.), prima di cedere ai trentaduesimi sul campo del Parma (2-0).
 * Il suo staff comprende il vice-allenatore Vincenzo Migliaccio e il collaboratore tecnico Ivan Moschella.
 
@@ -134,6 +134,6 @@ Sulla panchina rossazzurra, dopo un avvio con il 4-3-3 e il 4-2-3-1 e una parent
 
 | Periodo / Date Ufficiali | Durata Incarico | Panchine Ufficiali | Bilancio Complessivo (V-N-P) | Media Punti (Campionato) |
 | :--- | :--- | :---: | :---: | :---: |
-| 03/07/2026 — in carica | 152 giorni | **19** (16 C + 3 Coppe) | 8 V – 3 N – 8 P *(7-4-8 nei 90')* | **1,42** (**1,50** in Serie C) |
+| 03/07/2026 — in carica | 173 giorni | **22** (19 C + 3 Coppe) | 9 V – 5 N – 8 P *(8-6-8 nei 90')* | **1,45** (**1,53** in Serie C) |
 
-*Dati storici e rendimento tecnico certificati da verbale ufficiale e archivio gare del Catania FC (aggiornati al 2 dicembre 2026).*
+*Dati storici e rendimento tecnico certificati da verbale ufficiale e archivio gare del Catania FC (aggiornati al 23 dicembre 2026).*

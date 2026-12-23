@@ -1,14 +1,14 @@
 ---
 title: Marco Perrotta — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Marco Perrotta, difensore del Calcio Catania con 12 presenze e
+description: Biografia, presenze e statistiche ufficiali di Marco Perrotta, difensore del Calcio Catania con 15 presenze e
   0 gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/rosa-attuale/marco-perrotta
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-12-02'
+last_verified_date: '2026-12-23'
 role: Difensore
 current_squad: true
-total_appearances: 12
+total_appearances: 15
 seasons_count: 1
 image: assets/images/calciatori/marco-perrotta.jpg
 image_credits:
@@ -53,9 +53,9 @@ catania_periods:
 - 2024-
 total_goals: 0
 total_assists: 0
-minutes_played: 917
+minutes_played: 1057
 locked: true
-locked_date: '2026-12-02'
+locked_date: '2026-12-23'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 171696
 ---
@@ -89,7 +89,7 @@ tm_id: 171696
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>12</td>
+        <td>15</td>
         <th>Goal / Assist</th>
         <td>0 / 0</td>
       </tr>
@@ -105,11 +105,11 @@ tm_id: 171696
 
 | Stagione | Ruolo Tattico | Presenze | Gol | Assist | Ammonizioni | Espulsioni | Minuti Giocati |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-2027** | Difensore centrale | 12 | 0 | 0 | 1 | 0 | 917' |
-| **TOTALE** | — | **12** | **0** | **0** | **1** | **0** | **917'** |
+| **2026-2027** | Difensore centrale | 15 | 0 | 0 | 2 | 0 | 1057' |
+| **TOTALE** | — | **15** | **0** | **0** | **2** | **0** | **1057'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **12 presenze ufficiali**, disputando **917 minuti** di gioco effettivo, siglando **0 gol** e servendo **0 assist** distribuiti su **1 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **15 presenze ufficiali**, disputando **1057 minuti** di gioco effettivo, siglando **0 gol** e servendo **0 assist** distribuiti su **1 stagioni sportive**.
 
 
 ---

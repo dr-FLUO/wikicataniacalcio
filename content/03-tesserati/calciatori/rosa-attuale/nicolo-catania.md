@@ -1,14 +1,14 @@
 ---
 title: Nicolo Catania — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Nicolò Catania, centrocampista del Calcio Catania con 4 presenze
+description: Biografia, presenze e statistiche ufficiali di Nicolò Catania, centrocampista del Calcio Catania con 7 presenze
   e 0 gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/rosa-attuale/nicolo-catania
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-12-02'
+last_verified_date: '2026-12-23'
 role: Centrocampista
 current_squad: true
-total_appearances: 4
+total_appearances: 7
 seasons_count: 1
 tags:
 - calciatori
@@ -41,9 +41,9 @@ catania_periods:
 - 2024-
 total_goals: 0
 total_assists: 0
-minutes_played: 46
+minutes_played: 61
 locked: true
-locked_date: '2026-12-02'
+locked_date: '2026-12-23'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 1313797
 ---
@@ -80,7 +80,7 @@ tm_id: 1313797
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>4</td>
+        <td>7</td>
         <th>Goal / Assist</th>
         <td>0 / 0</td>
       </tr>
@@ -96,11 +96,11 @@ tm_id: 1313797
 
 | Stagione | Ruolo Tattico | Presenze | Gol | Assist | Ammonizioni | Espulsioni | Minuti Giocati |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-2027** | Ala destra | 4 | 0 | 0 | 0 | 0 | 46' |
-| **TOTALE** | — | **4** | **0** | **0** | **0** | **0** | **46'** |
+| **2026-2027** | Ala destra | 7 | 0 | 0 | 0 | 0 | 61' |
+| **TOTALE** | — | **7** | **0** | **0** | **0** | **0** | **61'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **4 presenze ufficiali**, disputando **46 minuti** di gioco effettivo, siglando **0 gol** e servendo **0 assist** distribuiti su **1 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **7 presenze ufficiali**, disputando **61 minuti** di gioco effettivo, siglando **0 gol** e servendo **0 assist** distribuiti su **1 stagioni sportive**.
 
 
 ---

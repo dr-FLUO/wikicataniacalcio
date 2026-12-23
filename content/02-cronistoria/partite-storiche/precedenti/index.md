@@ -5,7 +5,7 @@ description: Bilanci storici, statistiche comparative, vittorie memorabili e pre
 slug: 02-cronistoria/partite-storiche/precedenti
 entity_type: thematic_dossier
 status: verified
-last_verified_date: 2026-12-02
+last_verified_date: 2026-12-23
 tags:
 - precedenti
 - partite-storiche
@@ -35,7 +35,7 @@ aliases:
 In questa sezione sono raccolti i dossier monografici sui confronti diretti disputati dal Catania contro club rivali o storici, con il dettaglio di vittorie, pareggi, sconfitte e gol segnati.
 
 > [!tip] Classifica Perpetua delle 45 Squadre più Affrontate (1929–Oggi)
-> La graduatoria completa delle **274 avversarie** affrontate dal Catania nelle **3.345 gare ufficiali** censite nei 95 fascicoli stagionali (guidata da **Messina** con 89 sfide, **Palermo** con 82, **Catanzaro** con 66, **Reggina** con 59 e **Taranto** con 57) è consultabile direttamente nella pagina principale **[[02-cronistoria/partite-storiche/index#2-archivio-storico-dei-precedenti-e-classifica-delle-squadre-piu-affrontate-1929oggi|Tabellini Storici e Classifica Perpetua degli Avversari]]**.
+> La graduatoria completa delle **274 avversarie** affrontate dal Catania nelle **3.348 gare ufficiali** censite nei 95 fascicoli stagionali (guidata da **Messina** con 89 sfide, **Palermo** con 82, **Catanzaro** con 66, **Reggina** con 59 e **Taranto** con 57) è consultabile direttamente nella pagina principale **[[02-cronistoria/partite-storiche/index#2-archivio-storico-dei-precedenti-e-classifica-delle-squadre-piu-affrontate-1929oggi|Tabellini Storici e Classifica Perpetua degli Avversari]]**.
 
 ---
 

@@ -1,14 +1,14 @@
 ---
 title: Catello Amendola — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Catello Amendola, centrocampista del Calcio Catania con 0 presenze
+description: Biografia, presenze e statistiche ufficiali di Catello Amendola, centrocampista del Calcio Catania con 2 presenze
   e 0 gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/rosa-attuale/catello-amendola
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-12-02'
+last_verified_date: '2026-12-23'
 role: Centrocampista
 current_squad: true
-total_appearances: 0
+total_appearances: 2
 seasons_count: 1
 tags:
 - calciatori
@@ -41,9 +41,9 @@ catania_periods:
 - 2024-
 total_goals: 0
 total_assists: 0
-minutes_played: 0
+minutes_played: 6
 locked: true
-locked_date: '2026-12-02'
+locked_date: '2026-12-23'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 1133143
 ---
@@ -80,7 +80,7 @@ tm_id: 1133143
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>0</td>
+        <td>2</td>
         <th>Goal / Assist</th>
         <td>0 / 0</td>
       </tr>
@@ -96,11 +96,11 @@ tm_id: 1133143
 
 | Stagione | Ruolo Tattico | Presenze | Gol | Assist | Ammonizioni | Espulsioni | Minuti Giocati |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-2027** | Mediano | 0 | 0 | 0 | 0 | 0 | 0' |
-| **TOTALE** | — | **0** | **0** | **0** | **0** | **0** | **0'** |
+| **2026-2027** | Mediano | 2 | 0 | 0 | 0 | 0 | 6' |
+| **TOTALE** | — | **2** | **0** | **0** | **0** | **0** | **6'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **0 presenze ufficiali**, disputando **0 minuti** di gioco effettivo, siglando **0 gol** e servendo **0 assist** distribuiti su **1 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **2 presenze ufficiali**, disputando **6 minuti** di gioco effettivo, siglando **0 gol** e servendo **0 assist** distribuiti su **1 stagioni sportive**.
 
 
 ---

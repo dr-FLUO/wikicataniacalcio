@@ -1,13 +1,13 @@
 ---
 title: Matteo Di Gennaro — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Matteo Di Gennaro, difensore del Calcio Catania con 58 presenze
+description: Biografia, presenze e statistiche ufficiali di Matteo Di Gennaro, difensore del Calcio Catania con 59 presenze
   e 4 gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/rosa-attuale/matteo-di-gennaro
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-12-02'
+last_verified_date: '2026-12-23'
 role: Difensore
-total_appearances: 58
+total_appearances: 59
 seasons_count: 3
 tags:
 - calciatori
@@ -58,9 +58,9 @@ catania_periods:
 - 2024-
 total_goals: 4
 total_assists: 3
-minutes_played: 5123
+minutes_played: 5208
 locked: true
-locked_date: '2026-12-02'
+locked_date: '2026-12-23'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 177188
 ---
@@ -94,7 +94,7 @@ tm_id: 177188
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>58</td>
+        <td>59</td>
         <th>Goal / Assist</th>
         <td>4 / 3</td>
       </tr>
@@ -112,18 +112,18 @@ Guida tattica del pacchetto arretrato dall'alto dei suoi 191 centimetri, **Matte
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **2024-2025** | Difensore centrale | 28 | 2 | 2 | 7 | 0 | 2550' |
 | **2025-2026** | Difensore centrale | 21 | 2 | 1 | 6 | 0 | 1837' |
-| **2026-2027** | Difensore centrale | 9 | 0 | 0 | 3 | 0 | 736' |
-| **TOTALE** | — | **58** | **4** | **3** | **16** | **0** | **5123'** |
+| **2026-2027** | Difensore centrale | 10 | 0 | 0 | 3 | 0 | 821' |
+| **TOTALE** | — | **59** | **4** | **3** | **16** | **0** | **5208'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **58 presenze ufficiali**, disputando **5123 minuti** di gioco effettivo, siglando **4 gol** e servendo **3 assist** distribuiti su **3 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **59 presenze ufficiali**, disputando **5208 minuti** di gioco effettivo, siglando **4 gol** e servendo **3 assist** distribuiti su **3 stagioni sportive**.
 
 
 ## Profilo e Carriera in Rossazzurro
 
 Prelevato dalla Carrarese per sessantamila euro nell'estate della [[02-cronistoria/stagioni/2024-2025|stagione 2024-2025]], il centrale marchigiano portò carisma e senso della posizione nella linea a tre disegnata da [[03-tesserati/allenatori/domenico-toscano|Domenico Toscano]]. La sua prima annata alle pendici dell'Etna fu quella di più intenso impiego, con **28 presenze integrali o quasi (2.550 minuti)**, 2 assist e **2 gol** pesanti: uno nella sfida esterna di Foggia e l'altro nel successo di ritorno a Pescara durante i playoff nazionali.
 
-Confermato cardine difensivo nella [[02-cronistoria/stagioni/2025-2026|stagione 2025-2026]], vissuta tra Toscano e [[03-tesserati/allenatori/william-viali|William Viali]] sotto la presidenza di [[01-societa/presidenti/ross-pelligra|Ross Pelligra]], mise a referto **21 apparizioni (1.837 minuti)** e altri 2 sigilli al Massimino contro Team Altamura e Cavese nel cammino verso il secondo posto e la semifinale playoff. Nell'avvio della [[02-cronistoria/stagioni/2026-2027|stagione 2026-2027]], guidato da [[03-tesserati/allenatori/emilio-longo|Emilio Longo]], ha aggiunto **9 gare e 736 minuti**, raggiungendo complessivamente **58 presenze, 4 gol, 3 assist e 5.123 minuti**.
+Confermato cardine difensivo nella [[02-cronistoria/stagioni/2025-2026|stagione 2025-2026]], vissuta tra Toscano e [[03-tesserati/allenatori/william-viali|William Viali]] sotto la presidenza di [[01-societa/presidenti/ross-pelligra|Ross Pelligra]], mise a referto **21 apparizioni (1.837 minuti)** e altri 2 sigilli al Massimino contro Team Altamura e Cavese nel cammino verso il secondo posto e la semifinale playoff. Nell'avvio della [[02-cronistoria/stagioni/2026-2027|stagione 2026-2027]], guidato da [[03-tesserati/allenatori/emilio-longo|Emilio Longo]], ha aggiunto **10 gare e 821 minuti**, raggiungendo complessivamente **59 presenze, 4 gol, 3 assist e 5.208 minuti**.
 
 ---
 

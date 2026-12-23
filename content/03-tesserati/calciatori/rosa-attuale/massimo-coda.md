@@ -1,14 +1,14 @@
 ---
 title: Massimo Coda — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Massimo Coda, attaccante del Calcio Catania con 15 presenze e 5
+description: Biografia, presenze e statistiche ufficiali di Massimo Coda, attaccante del Calcio Catania con 16 presenze e 5
   gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/rosa-attuale/massimo-coda
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-12-02'
+last_verified_date: '2026-12-23'
 role: Attaccante
 current_squad: true
-total_appearances: 15
+total_appearances: 16
 seasons_count: 1
 tags:
 - calciatori
@@ -58,9 +58,9 @@ catania_periods:
 - 2024-
 total_goals: 5
 total_assists: 1
-minutes_played: 648
+minutes_played: 672
 locked: true
-locked_date: '2026-12-02'
+locked_date: '2026-12-23'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 33763
 ---
@@ -94,7 +94,7 @@ tm_id: 33763
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>15</td>
+        <td>16</td>
         <th>Goal / Assist</th>
         <td>5 / 1</td>
       </tr>
@@ -110,11 +110,11 @@ tm_id: 33763
 
 | Stagione | Ruolo Tattico | Presenze | Gol | Assist | Ammonizioni | Espulsioni | Minuti Giocati |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-2027** | Punta centrale | 15 | 5 | 1 | 1 | 0 | 648' |
-| **TOTALE** | — | **15** | **5** | **1** | **1** | **0** | **648'** |
+| **2026-2027** | Punta centrale | 16 | 5 | 1 | 1 | 0 | 672' |
+| **TOTALE** | — | **16** | **5** | **1** | **1** | **0** | **672'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **15 presenze ufficiali**, disputando **648 minuti** di gioco effettivo, siglando **5 gol** e servendo **1 assist** distribuiti su **1 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **16 presenze ufficiali**, disputando **672 minuti** di gioco effettivo, siglando **5 gol** e servendo **1 assist** distribuiti su **1 stagioni sportive**.
 
 
 ---

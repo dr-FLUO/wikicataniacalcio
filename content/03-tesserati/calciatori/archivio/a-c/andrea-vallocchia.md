@@ -1,14 +1,14 @@
 ---
 title: Andrea Vallocchia — Scheda Giocatore e Statistiche nel Calcio Catania
-description: Biografia, presenze e statistiche ufficiali di Andrea Vallocchia, centrocampista del Calcio Catania con 14 presenze
+description: Biografia, presenze e statistiche ufficiali di Andrea Vallocchia, centrocampista del Calcio Catania con 17 presenze
   e 0 gol registrati in maglia rossazzurra.
 slug: 03-tesserati/calciatori/archivio/a-c/andrea-vallocchia
 entity_type: calciatore
 status: verified
-last_verified_date: '2026-12-02'
+last_verified_date: '2026-12-23'
 role: Centrocampista
 current_squad: true
-total_appearances: 14
+total_appearances: 17
 seasons_count: 1
 image: assets/images/calciatori/andrea-vallocchia.jpg
 image_credits:
@@ -44,10 +44,10 @@ aliases:
 - tesserati/andrea-vallocchia
 - calciatori/andrea-vallocchia
 total_goals: 0
-total_assists: 1
-minutes_played: 982
+total_assists: 2
+minutes_played: 1252
 locked: true
-locked_date: '2026-12-02'
+locked_date: '2026-12-23'
 locked_by: quadratura_transfermarkt_dataset_1935_2026
 tm_id: 355929
 ---
@@ -81,9 +81,9 @@ tm_id: 355929
       </tr>
       <tr class="nfc-stats-row">
         <th>Presenze</th>
-        <td>14</td>
+        <td>17</td>
         <th>Goal / Assist</th>
-        <td>0 / 1</td>
+        <td>0 / 2</td>
       </tr>
     </tbody>
   </table>
@@ -97,11 +97,11 @@ tm_id: 355929
 
 | Stagione | Ruolo Tattico | Presenze | Gol | Assist | Ammonizioni | Espulsioni | Minuti Giocati |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-2027** | Centrocampista | 14 | 0 | 1 | 1 | 0 | 982' |
-| **TOTALE** | — | **14** | **0** | **1** | **1** | **0** | **982'** |
+| **2026-2027** | Centrocampista | 17 | 0 | 2 | 2 | 0 | 1252' |
+| **TOTALE** | — | **17** | **0** | **2** | **2** | **0** | **1252'** |
 
 > [!info] Dettaglio di Rendimento Agonistico
-> In maglia rossazzurra, il calciatore ha collezionato complessivamente **14 presenze ufficiali**, disputando **982 minuti** di gioco effettivo, siglando **0 gol** e servendo **1 assist** distribuiti su **1 stagioni sportive**.
+> In maglia rossazzurra, il calciatore ha collezionato complessivamente **17 presenze ufficiali**, disputando **1252 minuti** di gioco effettivo, siglando **0 gol** e servendo **2 assist** distribuiti su **1 stagioni sportive**.
 
 
 ---
